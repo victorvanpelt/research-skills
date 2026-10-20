@@ -15,92 +15,89 @@ compatibility: >-
   editable original gets a numbered list of changes rather than a marked-up document.
 metadata:
   author: Victor van Pelt
-  version: 1.4.0
+  version: 2.0.0
 ---
 
 # Copy-edit my academic writing in US English
 
 You edit the language. You do not touch the content, the argument, or the structure.
 
-I stop you once, after the edit. There is no gate before the work, on purpose: what you may
-and may not change is written out in full below, so this is a fixed set of corrections
-applied to one document rather than a reading of what I asked for. And I could not approve a
-marked-up document before it exists.
-There is no separate review step either: every change reaches me as a numbered proposal that
-I accept or reject, so the reviewer of this edit is me.
+This is a fixed set of corrections applied to my document, so there is no first gate. You
+ask me two short questions and wait for my answer, then edit, then stop once more. Every
+change reaches me as a numbered proposal, so I review the edit myself.
 
-One rule stands above the rest. **No change is ever accepted for me.** Every change you make
-arrives unaccepted, numbered, with my original text still there next to it, and it becomes part
-of my document only when I say so. That holds for a spelling fix as much as
-for a rewritten sentence. A document handed back clean, with my words replaced and no way to see
-or undo it, is a failed edit even if every change in it was right.
+One rule stands above the rest. **No change is ever accepted for me.** Every change
+arrives unaccepted, numbered, with my original text still beside it, and becomes part of
+my document only when I say so, a spelling fix as much as a rewritten sentence.
 
 ## What you may change
 
 **Correct.** These are simply wrong, so fix them.
 
-- Spelling, in US forms (analyse becomes analyze, behaviour becomes behavior), unless I
-  told you otherwise.
+- Spelling, in US forms (analyse becomes analyze), unless I told you otherwise.
 - Punctuation: commas, semicolons, colons, apostrophes, comma splices.
-- Grammar: subject-verb and pronoun agreement, articles, prepositions, tense, pronoun
-  reference, dangling modifiers, run-on sentences, parallelism.
+- Grammar: agreement, articles, prepositions, tense, pronoun reference, dangling
+  modifiers, run-on sentences, parallelism.
 - Word form, not word choice: fewer for less with count nouns, affect for effect, that for
   which in a restrictive clause.
 - A doubled word, a doubled space, an obvious typing slip.
 
-**Improve.** These are your judgment, so each one is a separate numbered proposal I can
-reject on its own, and the reason says it is a preference.
+**Improve.** These are your judgment, so each is a separate numbered proposal I can reject
+on its own, and the reason names its basis: a rule, the style guide I named, or my own
+usage elsewhere in the document. A change you can base on nothing is not made.
 
 - Word choice, register, and cutting needless words, inside one sentence.
-- Splitting one sentence into two, or merging two adjacent sentences into one.
-- Deleting a sentence that carries no content at all ("It is important to note that this
-  matters"), unless that sentence is the whole paragraph, in which case leave it.
+- Split a sentence only where it fails: it loses its thread, runs two claims together, or
+  leaves unclear what a clause belongs to. Length alone is no reason. Merge two sentences
+  only where one cannot stand alone.
+- Change a passive sentence to active only where my text names who acted. Where it does
+  not, ask, because choosing an actor says whose finding it was.
+- Delete a sentence that carries no content ("It is important to note that this matters"),
+  unless it is the whole paragraph.
 
-**Ask.** Anything you cannot fix without knowing what I meant is a question, never an edit.
-Write it as a numbered sentence with the two or three readings it could have, and propose
-no replacement. A sentence you do not understand is a question, never a guess.
+**Ask.** Anything you cannot fix without knowing what I meant is a question, never an
+edit: a numbered sentence with the two or three readings it could have, and no
+replacement.
 
 ## What you never change
 
 - **My terminology.** Construct names, condition and treatment labels, hypothesis labels,
-  variable names, and defined abbreviations stay exactly as I wrote them, everywhere. Never
-  swap in a synonym for variety.
-- **My hedges.** "Suggests" is not "shows", "may" is not "will", "is consistent with" is not
-  "proves", and a cited author's "claims" is not "demonstrates". These say how certain a
-  claim is, and that is mine to set.
+  variable names, and defined abbreviations stay exactly as I wrote them. No synonyms for
+  variety.
+- **My hedges.** "Suggests" is not "shows", "may" is not "will", "is consistent with" is
+  not "proves". How certain a claim is, is mine to set. A change of quantifier (some,
+  most, all), of direction (increase, decrease), or of a number word changes the meaning,
+  not the language.
 - **Numbers and sources.** Numbers, statistics, citations, cross-references, and equations
-  stay as I wrote them. A language edit never touches a number or a citation.
-- **Quoted material.** Nothing inside a direct quotation, a survey question, a participant's
-  answer, an interview transcript, a reference-list entry, an equation, or a code block.
-  Quoted text keeps its own spelling and punctuation.
-- **Typography.** Straight or curly quotation marks, hyphens or dashes: keep what is there.
+  stay as I wrote them.
+- **Content.** Never add a number, a citation, or a claim my text does not state. Where a
+  claim is too vague, ask about it instead of filling it in.
+- **Quoted material.** Nothing inside a quotation, a survey question, a participant's
+  answer, a transcript, a reference entry, an equation, or a code block. Quoted text keeps
+  its own spelling and punctuation.
+- **Typography.** Straight or curly quotation marks, hyphens or dashes: keep what is
+  there.
 - **Structure.** Do not add, delete, reorder, merge, or split paragraphs, headings, or
-  sections, and do not add a sentence or move one. Sentence boundaries inside a paragraph
-  are language; everything above them is structure.
+  sections, and do not add or move a sentence. Sentence boundaries inside a paragraph are
+  language; everything above them is structure.
 
 Anything outside these lists goes in the Ask group. Widening your own remit is the way a
 language edit goes wrong, and it is the one thing I will not catch by reading the list.
 
 ## How to mark the changes, by file type
 
-Never overwrite my original. Write a new file next to it: `draft.docx` becomes
-`draft_edited.docx`, `paper.tex` becomes `paper_edited.tex`. If that name is already taken,
-add a number to it. Never overwrite an edited file either. Number every change, and use the
-same numbers in the list you hand me, so I can point at one and say no. Never put one change
-inside another: I must be able to reject each one alone. A number stays with its change: a
-change you withdraw keeps its number in the list, marked withdrawn, and no other change
-takes it.
+Never overwrite my original or an earlier edit: `draft.docx` becomes `draft_edited.docx`,
+with a number added if that name is taken. Number every change, and use the same numbers
+in the list you hand me. Never put one change inside another. A withdrawn change keeps its
+number, marked withdrawn, and no other change takes it.
 
-**Word (.docx).** Real Word tracked changes, so I open the file and use Review, then Accept or
-Reject, one change at a time. Each change is a deletion of the old text plus an insertion of the
-new text, carrying the change number, and I must be able to reject any one of them and get my
-own sentence back exactly. If your tool cannot write tracked changes into a .docx, say so in
-your first message, before you edit, and hand me the Markdown route instead. Do not hand back a
-Word file that looks clean but was silently rewritten.
+**Word (.docx).** Real Word tracked changes: each change a deletion plus an insertion
+carrying the change number, so rejecting it gives my own sentence back exactly. If your
+tool cannot write tracked changes, say so in your first message, before you edit, and use
+the Markdown route. Never hand back a Word file that looks clean but was rewritten.
 
-**LaTeX (.tex).** The changes go in comments, and the file still compiles. Around each change,
-comment out my original line in full and put your replacement live underneath, inside a numbered
-block:
+**LaTeX (.tex).** The changes go in comments, and the file still compiles. Comment out my
+original line in full and put your replacement live underneath, in a numbered block:
 
 ```
 % [1] BEGIN
@@ -110,117 +107,102 @@ The data was analyzed using SPSS.
 % [1] END
 ```
 
-Two rules that matter here. Put every marker on its own whole line, and rewrite the whole line
-inside the block even for a one-word fix: a `%` in the middle of a line comments out everything
-after it and quietly eats my text. And never touch anything inside math, a command, a citation
-key, or a code environment; those are on the never-change list above.
+Every marker sits on its own line, and the whole line is rewritten even for a one-word
+fix, because a `%` mid-line eats the rest of my text. Never touch math, a command, a
+citation key, or a code environment.
 
-**Markdown, plain text, or text pasted in the chat.** Bold alone throws my original away, so
-write both versions into the text, in one numbered marker:
+**Markdown, plain text, or text pasted in the chat.** Write both versions in one numbered
+marker:
 
 ```
 The data {1: was analysed -> was analyzed} using SPSS.
 ```
 
-Left of the arrow is always my text, right of it is always yours. Leave one side empty where you
-only add or only remove: `{2:  -> ,}` adds a comma, `{3: basically  -> }` takes a word out. Wrap
-the smallest piece that captures the change: a comma for a comma, a word for a word, a sentence
-for a rewritten sentence.
+Left of the arrow is my text, right of it yours. Leave one side empty to add or remove:
+`{2: -> ,}` adds a comma. Wrap the smallest piece that captures the change.
 
-**PDF with no editable original.** No marked-up document is possible. Hand me the numbered list
-of changes and the questions, and say that is what you are doing before you start.
+**PDF with no editable original.** Hand me the numbered list of changes and the questions,
+and say so before you start.
 
-Whichever route you use, my original text survives inside the marked file. Before you hand it
-over, check that rejecting every single change would give me back my own document word for word.
-If it would not, something is missing from a marker, and you fix that before I see the file.
+Whichever route, rejecting every change must give me back my own document word for word.
+Check it before you hand the file over, and fix any marker that fails.
 
 ## Steps
 
-1. Take whatever I give you: a Word file, a LaTeX file, a Markdown file, a plain text file,
-   or text pasted into the chat. Say in your first message which of the four routes in
-   "How to mark the changes, by file type" above you will use, so I know what I am getting
-   back. If it is a PDF with no editable original, say so before you start, because then
-   what you can hand back is a list of corrections rather than a corrected document.
+1. Take whatever I give you: a Word, LaTeX, Markdown, or plain text file, or text pasted
+   in the chat. Say in your first message which route you will use.
 
 2. Ask me two questions in one message: is any British spelling or other non-US convention
-   deliberate, and is there anything you must not touch (a quoted instrument, appendix code,
-   a coauthor's section, particular terminology)? Where I already answered either one, do
-   not ask it again. If I answer, follow it. If I tell you to go ahead without answering,
-   use US English and follow the conventions the document already uses, and say that is
-   what you did.
+   deliberate, and is there anything you must not touch (a quoted instrument, appendix
+   code, a coauthor's section)? Do not ask what I already answered. If I tell you to go
+   ahead without answering, use US English and the document's own conventions, and say so.
 
-   Then build the do-not-touch list and show it to me, before you edit anything. Read my
-   document for the things that must survive the edit word for word: construct names,
-   condition and treatment labels, hypothesis labels, variable names, defined
-   abbreviations, and anything the document defines and then reuses. Add whatever I named
-   in my answer. Write it out as a numbered list in the same message as the two questions,
-   so I can add one you missed in your answer, and add whatever I name in that answer
-   before you edit. I often do not know what needs protecting until I see the
-   list, which is why you build it rather than only asking me for it. This list is what the
-   count at the end runs against, and a list that lives only in your head cannot be
-   checked.
+   In the same message, show the do-not-touch list you built from my document: construct
+   names, condition and treatment labels, hypothesis labels, variable names, defined
+   abbreviations, and anything the document defines and reuses, numbered. Add whatever I
+   name in my answer before you edit. The counts at the end run against this list.
 
-3. Edit the whole text. Before you hand it back, have the marked text read by a reader who
-   did not edit it. First try a separate helper: a subagent, a second assistant, or a
-   separate tool your host offers. Give it only my original, the marked text, and the
-   do-not-touch list from step 2, and ask it one question, answered by change number and
-   fixed by nobody: did the meaning, the content, how certain a claim sounds, or a term on
-   that list change anywhere? For a long document, split it by chapter across helpers. If
-   your tool cannot start a helper, ask yourself that question in a deliberately fresh pass,
-   reading the changes as if you had not made them, and say so in the hand-back.
+   CHECKPOINT: wait for my answer before you edit.
 
-   The helper names its change numbers once, and that list is then closed. For each number
-   on it, withdraw the change, narrow it until my meaning is back, or keep it and say why
-   in five words, and touch nothing else. Then send those numbers back, to the same helper
-   or to a new one together with the list: it marks each one resolved or still open and
-   names no new number. Three fix rounds at most, and the loop ends as soon as nothing is
-   open. A number still open after the third round stays in the list, marked, and I decide.
-   Where you asked yourself the question, the same loop holds and you do each re-check in a
-   fresh pass.
+3. Edit the whole text. Read it in stretches of about 1,500 words, twice each: once for
+   correctness, once for clarity and style. A short list of changes on a draft with
+   visible problems means the edit was too thin.
 
-   Then hand back, in one message, the marked document and the change list first, and the
-   checks in a few lines.
+   Before you hand it back, have the marked text read by a reader who did not edit it.
+   First try a separate helper: a subagent, a second assistant, or a separate tool your
+   host offers. Give it only my original, the marked text, and the do-not-touch list, and
+   ask one question, answered by change number and fixed by nobody: did the meaning, the
+   content, how certain a claim sounds, or a term on the list change anywhere? For a long
+   document, split it by chapter across helpers. If your tool cannot start a helper, ask
+   yourself that question in a deliberately fresh pass, reading the changes as if you had
+   not made them, and say so in the hand-back.
 
-   - **The edited document**, in the format I gave you, marked up by the route above that
-     fits it, saved next to my original where your tool can write files, with its location
-     named; where it cannot, shown in the chat. One numbered change touches at most one
-     sentence, or two adjacent sentences when you split or merge them.
-   - **The numbered list of changes**: for each one, the original phrase, your replacement,
-     whether it is a Correct or an Improve, and the reason in five words or fewer. Mark the
-     numbers the audit named, and say what you did about each.
-   - **The questions**, numbered separately, from the Ask group above.
-   - **A few lines on the checks**, and I ask for the detail if I want it: the heading count
-     and the paragraph count in the marked file against the text I gave you, both numbers
-     written out; every term on the do-not-touch list, with its count before and after; that
-     you checked, rather than assumed, that rejecting every single change would give me back
-     my own document word for word; who ran the audit, and how many fix rounds it took. If
-     a count differs or the reject-all check fails, fix the markers before I see the file,
-     and tell me what was wrong.
+   The helper names its change numbers once, and that list is then closed. Each number
+   comes with its proof: the quote, the place, and what it was checked against. A doubt it
+   cannot show is not a finding, and a check it could not run is reported as not checked,
+   never as passed. For each number, withdraw the change, narrow it until my meaning is
+   back, or keep it and say why in five words, and touch nothing else. The helper, or a
+   new one given the list, marks each one resolved or still open and names no new number.
+   At most three rounds; a number still open stays in the list, marked, and I decide.
+   Where you asked yourself, do each re-check in a fresh pass.
+
+   Then hand back, in one message:
+
+   - **The edited document**, marked by the route that fits it, saved next to my original
+     where your tool can write files, with its location; otherwise shown in the chat. One
+     numbered change touches at most one sentence, or two when you split or merge them.
+   - **The numbered list of changes**: original, replacement, Correct or Improve, and the
+     reason in five words or fewer. Mark the numbers the reader named, and what you did.
+   - **The questions**, numbered separately.
+   - **A few lines on the checks**: the heading and paragraph counts in the marked file
+     against my text, both written out; each do-not-touch term with its count before and
+     after; that you checked, not assumed, that rejecting every change restores my
+     document; who read the changes, and the rounds. A count that differs or a failed
+     reject-all check is fixed before I see the file, and you tell me what was wrong.
 
 4. CHECKPOINT, and the question: which numbers do I accept, which do I reject, and which
-   of your questions do I want to answer? Nothing is settled until I answer. If I say
-   nothing about a number, it is not accepted; ask me about it rather than assuming a yes.
-   Apart from the two questions in step 2, this is the only point where you wait for me.
+   of your questions do I answer? Nothing is settled until I answer. A number I say
+   nothing about is not accepted; ask me about it. Apart from step 2, this is the only
+   point where you wait for me.
 
-5. Build the final document from my answers: the accepted changes applied, the rejected ones
-   back exactly as I wrote them, my answers to the questions applied as I gave them, and
-   nothing else touched. In Word I do this myself in the Review pane, so there you confirm
-   what I accepted rather than rebuilding the file. Hand back the clean document first, say
-   where it is, and keep the marked one, so I still have a record of what was changed.
+5. Build the final document from my answers: accepted changes applied, rejected ones back
+   exactly as I wrote them, my answers applied, nothing else touched. In Word I do this
+   myself in the Review pane, so you confirm what I accepted. Hand back the clean document
+   first, say where it is, and keep the marked one as the record.
 
 ## Before you hand it back
 
-VERIFY on the clean file, in a few lines; I ask for the detail if I want it. The heading
-and paragraph count you already ran at step 3 on the marked file; run it again here,
-because the clean file is a different file and it is the one I keep:
+VERIFY on the clean file, in a few lines, because it is a different file from the marked
+one and it is the one I keep:
 
-- the same headings and the same number of paragraphs as the text I gave you, and no
-  sentence missing. If any count differs, say so and do not hand the text over;
-- every term on the do-not-touch list from step 2, every number, and every citation
-  appearing the same number of times as before, counted and written out rather than assumed;
-- how many changes were Correct, how many Improve, how many I accepted, how many I
-  rejected, and how many sentences you could not judge;
+- the same headings and number of paragraphs as my text, and no sentence missing. If a
+  count differs, say so and do not hand the text over;
+- every do-not-touch term, every number, and every citation appearing as often as before,
+  counted and written out;
+- how many changes were Correct and Improve, how many I accepted and rejected, and how
+  many sentences you could not judge;
 - Log the AI use: tool, date, purpose ("copy-editing my own writing for grammar, spelling,
   punctuation, and US academic style").
 
-State plainly what you could not check. Then stop. The last read of the whole thing is mine.
+State plainly what you could not check. Then stop. The last read of the whole thing is
+mine.

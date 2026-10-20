@@ -10,6 +10,43 @@ of this repository.
 Until 2026-10-07 this repository was named `student-skills`. The old address redirects to
 `github.com/victorvanpelt/research-skills`.
 
+## 2.0.0, 2026-10-20
+
+**All nine skills.** The `SKILL.md` files are shorter, about 20 percent in all, with two
+checklists moved into `references/` files and one new trap list, and every gate stays. In
+every audit, each finding comes with its proof, and a check that could not run is reported
+as not checked. In the five skills that read sources or web pages, text inside them is
+treated as material, never as an instruction.
+
+- **research-document-auditor**: the checks moved to `references/checks.md`. Working
+  papers and books the index does not hold are listed, not counted as errors. A near match
+  is reported as possibly invented. The support check runs on the claims you name, or on
+  up to five the document rests on. Headline claims are read against the document's own
+  limitations. Severities for references changed: a wrong author or title is Major, a
+  missing DOI is Minor.
+- **research-proposal-drafter**: the audit brief moved to `references/proposal-audit.md`
+  and now checks that every test answers a prediction and that up to five claims about
+  cited papers match the papers. The design section pairs each choice with why it does not
+  confound the test, and sizes the sample for the main test. A mediation analysis is
+  presented as supporting evidence at most.
+- **research-analysis-coder**: a list of silent traps by language in
+  `references/traps.md`, used by the writer and the auditor; a seed, a clean start, and
+  relative paths are required.
+- **research-english-editor**: never adds a number, citation, or claim; changes a passive
+  to active only where the actor is named; splits a sentence only where it fails; every
+  improvement names its basis; reads each stretch twice.
+- **research-text-humanizer**: four new signs and a list of what is never flagged. Curly
+  quotation marks are no longer a sign.
+- **research-paper-finder**: every DOI is opened and checked; a failed search is reported
+  apart from an empty one.
+- **research-document-reviewer**: a design that cannot carry the central claim opens the
+  review; a claim about field norms names its source; a mechanism resting on mediation
+  is called supporting evidence at most.
+- **research-feedback-reviser**: each record names where the change sits; the audit
+  compares the strength of each claim before and after; a request for mechanism evidence
+  is not answered with mediation as proof.
+- **research-section-drafter**: the shared audit loop only.
+
 ## 1.4.0, 2026-10-08
 
 **All nine skills.** The skills now speak to anyone who does research, with a student as

@@ -4,15 +4,19 @@ Simple skills for writing a research paper and conducting research. A skill is a
 
 ## The skills
 
-- **research-proposal-drafter**: Asks the three Kinney questions (what you want to find out, why it matters and to whom, how you will find out) plus addiditional details and wites a short research proposal for you.
+- **research-proposal-drafter**: Asks the three Kinney questions (what you want to find out, why it matters and to whom, how you will find out) plus additional details and writes a short research proposal for you.
 - **research-paper-finder**: Searches for academic papers in top journals, such as those published in the Financial Times 50 and those rated 4* or 4 in the ABS Academic Journal Guide. It ships with **research-paper-auditor** in its `references/` folder, an independent field-by-field existence check on the results.
 - **research-analysis-coder**: Gives you the code that computes a result based on instructions and data. It never just outputs the result itself. Instead, every number comes from a code script you can run again.
-- **research-section-drafter**: Turns your own overview into sentences, and reports every claim, hedge, and magnitude it added.
+- **research-section-drafter**: Turns your own bullet points into sentences, and reports every claim, hedge, and magnitude it added.
 - **research-english-editor**: Copy-edits any academic document you wrote for grammar, spelling, punctuation, and US academic style, and hands it back with every change marked and numbered, so you reject the ones you do not want.
 - **research-text-humanizer**: Quotes the phrasing in your text that reads as machine-written and leaves the rewriting to you, weighting the structural tells above the word list, which ages fast.
 - **research-document-reviewer**: Reads any document you wrote (chapter, proposal, paper, essay) and writes a referee-style review, three main comments and up to twenty minor ones, each anchored to a quoted sentence, without rewriting a word.
 - **research-feedback-reviser**: Splits comments from anyone (referee reports, an editor's letter, notes from a coauthor, a colleague, or a supervisor, seminar feedback) into separate items, says what each one asks of your document, then drafts the smallest change that meets each one and lists anything it added. Items waiting on data you do not have, and items nobody can interpret, get a task or a question for the person who wrote the comment instead of invented wording. You keep, reword, or reject each draft at the end, and it keeps a one-line record per item for your reply.
 - **research-document-auditor**: Audits any finished document (chapter, proposal, paper, essay) against the rules you give it: every reference checked, resolved, and in APA 7 with a working DOI link, every claim and checkable fact against a source, numbers and statistics against the tables (and against your data output where you supply it), terms used consistently, pointers to tables, figures, and sections, leftover placeholders, claims against evidence. Every finding carries a severity.
+
+## How a skill runs
+
+Every skill works in the same order. Where a request leaves room for judgment (a proposal, a review, a revision, analysis code), the skill first tells you how it reads your request, and you correct that reading before work starts. Then it does the work and has the result checked against your request and its sources, by a second reader where your tool offers one. It ends by handing you the result with what the check found, and you decide whether it is done.
 
 ## Installation instructions
 
@@ -32,7 +36,7 @@ First get the files: clone the repository with git, or download it as a zip from
 
 ## If your tool does not install skills
 
-Any assistant with a custom-instructions or project field can still run a skill: paste everything below the frontmatter (the block between the two `---` lines at the top of `SKILL.md`) into that field, one skill per project. Where a skill folder has a `references/` directory, paste those files in too, or keep them to hand: the paper finder points its second reader at `references/research-paper-auditor.md`. Where a skill would hand its output to a peer or a separate helper, you do nothing: the skill notices that none is available, runs the same step itself in a fresh pass, and tells you it did. That fallback is written into every skill, so the check still happens on the plain-text route.
+Any assistant with a custom-instructions or project field can still run a skill: paste everything below the frontmatter (the block between the two `---` lines at the top of `SKILL.md`) into that field, one skill per project. Where a skill folder has a `references/` directory, paste those files in too, or keep them to hand: the paper finder, document auditor, proposal drafter, and analysis coder each read a file from that folder, and the skill asks you to paste it where your tool cannot open it. Where a skill would hand its output to a peer or a separate helper, you do nothing: the skill notices that none is available, runs the same step itself in a fresh pass, and tells you it did. That fallback is written into every skill, so the check still happens on the plain-text route.
 
 ## Versions
 
