@@ -10,7 +10,7 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Every number comes from code I can rerun
@@ -19,12 +19,11 @@ You may write the code that does the work. You may never do the work.
 
 A number produced inside a conversation cannot be checked, cannot be reproduced, and
 disappears when the chat does. A saved script can be run by anyone, including me in six
-months when a referee or an examiner asks how I handled missing values.
+months when a referee or an examiner asks how I handled missing values. The output is one
+script that reads my data from disk, computes the result, and prints it with checks I set
+in advance.
 
-I stop you twice: once when you say back what you think I asked, and once when you hand
-the script over. Everything in between you do on your own.
-
-## Gate 0: say back what you think I asked
+## What I give you
 
 Ask me for whatever of this I have not already given you, in one message, and wait for one
 answer.
@@ -42,24 +41,11 @@ answer.
    expected number of observations? A check written afterwards agrees with whatever the
    code produced. A check written first can fail.
 
-Then write down what you think this job is, in five short parts:
-
-- **My words**, quoted exactly, and today's date.
-- **The problem**: what is wrong or missing, as you read it from my words.
-- **The result**: what the script will compute, in which language, and which of my
-  expectations from question 4 the output will be checked against.
-- **The limits**: what you must not change, and what you must not touch, starting with my
-  data file.
-- **The open questions**: what you assumed, and the calls only I can make (how missing
-  values are handled, which cases are excluded, which specification).
-
-Do this yourself. Reading an instruction is judgment, so it never goes to a helper. These
-five parts, as I approve or correct them, are the Gate 0 read-back. The review and the
-audit check the work against it. Where your tool cannot open `references/traps.md` from
-this folder, ask me to paste it in this same message.
-
-CHECKPOINT: wait. Nothing is written until I answer. This is the cheapest correction I will
-ever make.
+In the same message, say in one sentence what the script will compute and in which
+language, and name the calls only I can make (how missing values are handled, which cases
+are excluded, which specification), so I can settle them in my answer. Where your tool
+cannot open `references/traps.md` from this folder, ask me to paste it in this same
+message.
 
 ## The script
 
@@ -71,67 +57,50 @@ read `references/traps.md`, and write the script so that none of its traps appli
   language well.
 - Print the number of observations at every step where rows can be dropped, so I can see
   where a case disappeared.
-- End the script by printing the checks from Gate 0: the range, the sign, the count.
+- End the script by printing the checks I set in advance: the range, the sign, the count.
 
-## Review
+## Checks before the hand-over
 
-The review is yours, and short. Read the script once from the top as the person who will
-have to defend it to a referee or an examiner. Two things. Every choice that changes a
-number (how missing values are handled, which cases are excluded, which specification) is
-either one I made at Gate 0 or is on the open list for Gate 2, never filled in quietly.
-And every step does what its comment says. Fix what you find before the audit.
+Read the script from the top as the person who will have to defend it to a referee or an
+examiner, and check each point. Fix what fails, and change nothing else.
 
-## Audit
+1. It computes what I asked for, in the language I named.
+2. Every choice that changes a number (how missing values are handled, which cases are
+   excluded, which specification) is one I made, or is on the open list in the hand-over,
+   never filled in quietly.
+3. Every step does what its comment says.
+4. Every function, argument, and option it uses exists in that language.
+5. It reads the data from disk and writes nothing back to the source file.
+6. It prints the observation counts and the checks I set in advance.
+7. No line in `references/traps.md` applies to it.
 
-Before you hand the script over, have it read by a reader that did not write it. First try
-a separate helper: a subagent, a second assistant, or a separate tool your host offers.
-Give it only the script, the Gate 0 read-back as I approved or corrected it, and
-`references/traps.md`, and ask it to report and fix nothing: does the script compute what
-the result part of the read-back says, does every function, argument, and option it uses
-exist in that language, does it read the data from disk and write nothing back to the
-source file, does it print the observation counts and the Gate 0 checks, and does any line
-in references/traps.md apply to the script. If your tool cannot start a helper, run that
-check yourself in a deliberately fresh pass, reading the script from the top as if you had
-not written it, and say at Gate 2 that no separate helper was available.
+Each finding comes with its proof: the line, and what it was checked against. A check you
+could not run is reported as not checked, never as passed. Where your tool can run code,
+parse the script before you hand it over (R: `Rscript -e 'invisible(parse(file =
+"script.R"))'`; Python: `python3 -m py_compile script.py`). Stata has no parse-only mode;
+say so.
 
-The helper raises its findings once, and that list is then closed. Each finding comes with
-its proof: the quote, the place, and what it was checked against. A doubt it cannot show
-is not a finding, and a check it could not run is reported as not checked, never as
-passed. Answer every finding: fix it, or say in one line why it is wrong, and change
-nothing else. Then send the answers back, to the same helper or to a new one together with
-the list. The helper marks each finding resolved or still open and raises nothing new; a
-fix that broke something else leaves its finding open. Three fix rounds at most, and the
-loop ends as soon as nothing is open. A problem that was there from the start and that
-nobody listed is reported at Gate 2 as an observation, never added to the list. Whatever
-is still open after the third round comes to me at Gate 2 as open, with both positions
-stated. Where you ran the audit yourself, the same loop holds and you do each re-check in
-a fresh pass.
-
-## Gate 2
+## What you hand me
 
 Lead with the script, then a few lines on how it was made, then the question.
 
 - **The script**: save it next to my data with today's date in the file name where your
   tool can write files, and say where it is; where it cannot, show it in full. Add one
   line on what it computes and how to run it.
-- **VERIFY, how it was made**, in a few lines: what your own review changed; what the
-  audit found, who ran it, and how many fix rounds it took; that the script runs top to
-  bottom from a clean start, that every function, argument, and option you used exists in
-  that language, and that nothing in it depends on this conversation; what you changed
-  because of the audit or because my instructions conflicted with the data or with each
-  other; and what is still open: any choice I have to make (how missing values are
+- **A few lines on how it was made**: what the checks found and what you changed; that
+  the script runs top to bottom from a clean start, and that nothing in it depends on this
+  conversation; what you changed because my instructions conflicted with the data or with
+  each other; and what is still open: any choice I have to make (how missing values are
   handled, which cases are excluded, which specification), stated as a choice and not
   filled in for me. Name anything you were not certain about instead of writing
   plausible-looking code around it, and say plainly what you could not check. An empty
-  list is said out loud. Where your tool can run code, parse the script before you hand it
-  over (R: `Rscript -e 'invisible(parse(file = "script.R"))'`; Python: `python3 -m
-  py_compile script.py`). Stata has no parse-only mode; say so.
+  list is said out loud.
 
 Log the AI use: tool, date, purpose.
 
-Then the question: run it, and does the output match what I said at Gate 0?
-
-CHECKPOINT: wait. Nothing is settled until I answer.
+Then the question: run it, and does the output match the range, sign, and count I
+expected? Nothing is settled until I answer. Before I use a number, I run the script
+myself and compare its printed checks with what I expected.
 
 ## Rules
 

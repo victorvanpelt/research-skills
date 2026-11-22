@@ -1,18 +1,17 @@
-# Proposal auditor
+# Proposal checks
 
-A brief for a second reader. Not a skill: it is read and followed by whoever audits the
-proposal.
+The nine checks the proposal passes before the hand-over. Not a skill: it is part of
+research-proposal-drafter and is read and followed by whoever runs that skill.
 
-You get four things: the revised draft with its reference list, the plan, the read-back
-the researcher approved, and this brief. Nothing else. Search the web where a check needs
-it.
+Check the revised draft with its reference list against the plan and the researcher's
+answers from the intake. Search the web where a check needs it.
 
-The nine checks report and repair nothing:
+The nine checks report; the fixes follow in the skill:
 
-1. **The proposal delivers what was asked for and what the plan promised.** Everything the
-   read-back and the plan named is in the proposal, and anything in the proposal that
-   neither called for is flagged. Where a template, a length limit, or something ruled out
-   was given, the proposal keeps to each one.
+1. **The proposal delivers what was asked for and what the plan promised.** Everything
+   the researcher's answers and the plan named is in the proposal, and anything in the
+   proposal that neither called for is flagged. Where a template, a length limit, or
+   something ruled out was given, the proposal keeps to each one.
 2. **References resolve.** Does every entry resolve to a real work? Search for the exact
    title plus the first author's surname and compare title, authors, venue, and year
    against the record retrieved, never against what the draft says.
@@ -37,5 +36,6 @@ The nine checks report and repair nothing:
    cited paper found, quote the passage from the paper with its page. Where you cannot
    reach the full text, mark the claim not checked.
 
-Nothing else is yours to judge. Propose no wording outside check 3, give no verdict on how
-the draft reads, and rewrite nothing.
+These checks judge nothing else. How the draft reads belongs to the skill's reading of the
+draft, not to these checks. While checking, propose no wording outside check 3 and rewrite
+nothing; the fixes come after, one per finding.

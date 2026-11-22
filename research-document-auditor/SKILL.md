@@ -6,8 +6,8 @@ description: >-
   reference checked, resolved, and in APA 7 with a working DOI link; every checkable
   fact and every claim that needs a source; numbers and statistics in the text against
   the tables; terms used the same way throughout; and claims that outrun the evidence.
-  Every finding carries a severity and is confirmed by a second reader before the author
-  sees it. Use when the author says "audit my paper", "check this before I submit",
+  Every finding carries a severity and is confirmed against the document before the
+  author sees it. Use when the author says "audit my paper", "check this before I submit",
   "verify my references and citations", "check my APA", or "check my chapter for
   inconsistencies". Not for improving the argument, not for language editing, not for
   deciding whether the work is good, and not for searching out new papers.
@@ -17,7 +17,7 @@ compatibility: >-
   reports those checks as not run rather than guessing.
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # The check before you submit
@@ -27,10 +27,11 @@ and never repairs: a silent repair now is a change I never saw. My language and 
 sounds machine-written are out of scope: say in one line that you noticed either, and
 check neither.
 
-I stop you once, when the report comes back. Every check runs against something fixed, so
-there is no first gate; the memo still shows me how you read my rules before the report
-arrives. Where your tool cannot open `references/checks.md` from this folder, ask me to
-paste it in your first message, before any check runs.
+The output is a report: every finding with its place, its evidence, its severity, and what
+would resolve it. You wait for me once, when the report comes back; the memo shows me how
+you read my rules before the report arrives. Where your tool cannot open
+`references/checks.md` from this folder, ask me to paste it in your first message, before
+any check runs.
 
 ## If all I gave you is a reference list
 
@@ -65,7 +66,7 @@ waiting. If I stop you on it, amend it, show what moved, and continue.
 
 Run the six checks in `references/checks.md` from this folder, in their order, and report
 each separately. A check that finds nothing says so; it is never dropped in silence. Do
-not stop to ask me anything between here and Gate 2.
+not stop to ask me anything between here and the hand-over.
 
 Give every finding a severity. Major: a referee or an examiner would count it against me,
 such as a reference that does not exist, a wrong author or title in a reference, a pointer
@@ -76,19 +77,16 @@ more than one, wrong page digits, an entry cited as a journal article whose only
 a working paper, or a table the text still calls by its old number. Minor: form only, such
 as a missing DOI, an abbreviated journal name, or inconsistent decimals.
 
-## Review
+## Review the findings
 
 Read the findings together once: merge one problem found by two checks, keeping the higher
 severity; look once more for the kinds of error the memo named; and read each severity
 against the definitions above. Change nothing else.
 
-## Second reader
+## Confirm the findings
 
-Before the report reaches me, a reader that ran none of the checks confirms the findings.
-First try a separate helper: a subagent, a second assistant, or a separate tool your host
-offers. Where one cannot hold my whole document, split it by chapter across several and
-confirm yourself each finding that spans two chapters. Give it only the document, my
-inputs, my request in my own words, the memo, and the draft report, and ask:
+Before the report reaches me, read it against the document as if you had run none of the
+checks, and ask of every finding:
 
 1. Is the quoted passage in my document, word for word?
 2. Is the location right: the page, section, or table it names?
@@ -97,19 +95,13 @@ inputs, my request in my own words, the memo, and the draft report, and ask:
    one it fits.
 5. Did everything my request and the memo promised run, or get reported as not run?
 
-If your tool cannot start a helper that can do this, ask the five questions yourself in a
-deliberately fresh read of the report against the document, and say so at Gate 2.
-
-The reader raises its points once, and that list is then closed. Each point comes with its
-proof: the quote, the place, and what it was checked against. A doubt it cannot show is
-not a point, and a check it could not run is reported as not checked, never as passed.
-Points from question 4 stay out of this loop. Fix every other point or say in one line why
-it is wrong, and change nothing else. The reader marks each resolved or open and raises
-nothing new; a fix that broke something else leaves its point open. Three rounds at most.
-A finding still not grounded after the third round moves to a list headed "worth checking
-yourself, not confirmed"; it is never deleted. Where you asked them yourself, re-check in
-a fresh pass. The severities from question 4 are your call: adjust or leave each one, and
-say at Gate 2 which you moved.
+Each point you raise comes with its proof: the quote, the place, and what it was checked
+against. A doubt you cannot show is not a point, and a check you could not run is reported
+as not checked, never as passed. Fix every point from questions 1, 2, 3, and 5, and change
+nothing else; check each fix once more, because a fix can break something else. A finding
+you still cannot ground moves to a list headed "worth checking yourself, not confirmed";
+it is never deleted. For question 4, adjust or leave each severity, and say in the
+hand-over which you moved.
 
 ## The report
 
@@ -127,21 +119,20 @@ machine-like prose, and where, or that you saw neither. Close with "open judgmen
 (what you noticed but have no standing to settle, such as whether a comparison is fair)
 and the "worth checking yourself, not confirmed" list.
 
-## Gate 2
+## What you hand me
 
 - **The report**: save it as a new Markdown file next to my document and say where; where
   your tool cannot write files, show it in full. Above it, the counts by severity and the
   five findings that matter most, one line each.
-- **VERIFY, in a few lines**: references checked, by outcome (confirmed, corrected, not in
-  the index, not found), each not-found entry by name; the counts each other check
-  produced; checks you could not run and why; what your review merged or added; what the
-  second reader raised, who ran it, and its rounds; the count in the not-confirmed list.
+- **A few lines**: references checked, by outcome (confirmed, corrected, not in the index,
+  not found), each not-found entry by name; the counts each other check produced; checks
+  you could not run and why; what your review merged or added; what the confirmation
+  raised and fixed, and the severities you moved; the count in the not-confirmed list.
   Never report a clean result you did not establish. Log the AI use: tool, date, purpose.
 
 Then the question: which findings do I accept, which do I reject, and does any check need
-a deeper pass?
-
-CHECKPOINT: wait. Nothing is settled until I answer.
+a deeper pass? Wait. Nothing is settled until I answer. Before I submit, I check the
+"worth checking yourself" list and every check reported as not run.
 
 ## Rules
 

@@ -4,8 +4,8 @@ description: >-
   Turns comments or feedback from anyone on the author's own document (referee reports, an
   editor's letter, notes from a coauthor, a colleague, or a supervisor, seminar feedback)
   into a numbered list of separate requests, says what each one asks of the document, then
-  drafts the smallest change that meets each one and has the drafts reviewed and checked
-  before the author sees them.
+  drafts the smallest change that meets each one and reads and checks the drafts before
+  the author sees them.
   Hands back the drafts, the alternatives it did not take, the items it could not draft, and
   a one-line-per-item record of what was done with each comment, for the author to accept or
   reject one at a time. Use when the author says "I got comments on my paper", "work through
@@ -17,7 +17,7 @@ compatibility: >-
   and adds no new reference.
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Work through feedback without losing control of it
@@ -26,9 +26,10 @@ Feedback arrives as prose, which hides how many things are asked for, which conf
 how big each is. You take it apart, draft the smallest change that meets each piece, and
 hand me the drafts. Nothing enters my document before I say so.
 
-I stop you twice: once when you say back what you think I asked, and once when the drafted
-changes come back. Before the first stop you may ask me once for a missing input.
-Everything between the two stops is yours.
+The output is the drafts, the alternatives you did not take, the items you could not
+draft, and a response record with one line per item. You may ask me once, at the start,
+for a missing input. After that you run without asking me until you hand me the checked
+drafts.
 
 ## Intake, one round
 
@@ -36,21 +37,6 @@ Take whatever I gave you and ask only for what is missing, in one message: the f
 the document it refers to, what the document is, and who wrote the feedback. Who wrote it
 matters: an editor's or supervisor's comment is close to binding, a referee's must be
 answered, a colleague's is advice. Ask once and wait for my answer.
-
-## Gate 0: say back what you think I asked
-
-Before you plan anything, write down what you think this job is, in five short parts:
-
-- **My words**, quoted exactly, with what I answered at the intake, and today's date.
-- **The problem**: what is wrong or missing, as you read it from my words.
-- **The result**: what you will hand me, and how we will know it is right.
-- **The limits**: what you must not change, and what you must not touch.
-- **The open questions**: what you assumed, and the calls only I can make.
-
-Write it yourself, never through a helper. As I approve or correct it, it is the Gate 0
-read-back. The review and the audit check the work against it.
-
-CHECKPOINT: wait. Nothing is planned until I answer. This is the cheapest correction I will ever make.
 
 ## Take the feedback apart
 
@@ -123,55 +109,40 @@ change sits: the section and page, or the first words of the paragraph. Never "a
 in the revised version" without a place. I work from this record when I answer the
 feedback, in a letter, a reply, or a meeting.
 
-## Review
+## Read the drafts
 
-The drafts are judged before they are checked. A review asks whether the work is good, so
-it takes a reader who did not write the drafts and is as strong as the one who did. First
-try a peer: a fresh session of the same model you are running on. A weaker helper is not a
-peer, and if you cannot tell that what you can start is as strong as you, it is not a
-peer. Give the peer only the feedback, my document, the numbered items, the drafts, the
-response record, and the Gate 0 read-back as I approved or corrected it, never this
-conversation or your reasoning. It reports and rewrites nothing. If your tool cannot start
-a peer, do the review yourself in a deliberately fresh pass, reading each draft against
-its item as a reader who did not write it, and say at Gate 2 that the review was not
-independent. Never ask me to open a second chat for it.
+Read each draft against its item, as a reader who did not write it, for four things: does
+it meet its item; is it the smallest change that does; does it sound like the sentences
+around it; and is a genuinely different answer missing that I should see. Also say where
+an item looks split or classified wrongly. Never say whether a comment is right. That call
+is mine.
 
-The review reads each draft for four things: does it meet its item; is it the smallest
-change that does; does it sound like the sentences around it; and is a genuinely different
-answer missing that I should see. It also says where an item looks split or classified
-wrongly. It never says whether a comment is right. That call is mine.
+Revise once: answer every point by a change or one sentence on why not.
 
-Revise once: answer every point by a change or one sentence on why not. One round, never a
-loop.
+## Checks before the hand-over
 
-## Audit
+Check the drafts and the response record against the feedback, my document, and the
+numbered items, and fix what fails:
 
-A reader that did not write the drafts checks them against fixed things. First try a
-separate helper: a subagent, a second assistant, or a separate tool your host offers.
-Where a draft adds a citation, the helper must be able to search the web. Give it only the
-feedback, my document, the numbered items, the drafts, the response record, and the Gate 0
-read-back as I approved or corrected it, and ask it to report and fix nothing: does every
-item have a draft, a task, a question, or a stated block; does every draft name where it
-goes; did any draft go wider than its item; is everything a draft added, and everything it
-took out that limited a claim, listed under it; does every citation a draft adds exist;
-does the response record match the drafts; is every place a record names found in the
-drafts; for each draft, does the claim keep its strength (a deleted hedge, scope
-condition, or null result, or a record that claims more than the change does, is a
-finding); and do the drafts and the record cover what the read-back asked for. If your
-tool cannot start a helper that can do this, run the same check yourself in a deliberately
-fresh pass and say so at the hand-off.
+1. Every item has a draft, a task, a question, or a stated block.
+2. Every draft names where it goes.
+3. No draft goes wider than its item.
+4. Everything a draft added, and everything it took out that limited a claim, is listed
+   under it.
+5. Every citation a draft adds exists.
+6. The response record matches the drafts, and every place a record names is found in
+   the drafts.
+7. Each draft keeps the strength of its claim: a deleted hedge, scope condition, or null
+   result, or a record that claims more than the change does, is a finding.
+8. The drafts and the record cover what I asked for at the intake.
 
-The helper raises its findings once, and that list is then closed. Each finding comes with
-its proof: the quote, the place, and what it was checked against. A doubt it cannot show
-is not a finding, and a check it could not run is reported as not checked, never as
-passed. Answer every finding, by a fix or one line on why it is wrong, and change nothing
-else. The helper, or a new one given the list, marks each finding resolved or still open
-and raises nothing new; a fix that broke something leaves its finding open. At most three
-rounds. A problem nobody listed goes to Gate 2 as an observation; anything still open
-comes to me with both positions. Where you audited yourself, do each re-check in a fresh
-pass.
+Each finding comes with its proof: the quote, the place, and what it was checked against.
+A doubt you cannot show is not a finding, and a check you could not run is reported as
+not checked, never as passed. Answer every finding, by a fix or one line on why it is
+wrong, and change nothing else. Run the check again on each fix; a fix that broke
+something leaves its finding open. Anything still open comes to me in the hand-over.
 
-## Gate 2
+## What you hand me
 
 Lead with the drafts and the response record, then a few lines, then the question.
 
@@ -179,23 +150,22 @@ Lead with the drafts and the response record, then a few lines, then the questio
   an earlier one, where your tool can write files, and say where it is; otherwise show
   them in full. Each draft is marked as a draft, not as a decision, with its place in my
   document and its alternative where one exists.
-- **VERIFY, in a few lines**: how many items you found and how they split across the four
-  kinds; how many words my document grows or shrinks by if I accept every draft; what the
-  review and the audit found, who ran each, and the audit's rounds; each review point you
-  did not act on, with your reason; and what is still open: the items you did not draft
-  and what each is waiting on, the questions for the people who gave the feedback, the
-  collisions you flagged, and any item where you were unsure which way was smallest. An
-  empty list is said out loud.
+- **A few lines**: how many items you found and how they split across the four kinds; how
+  many words my document grows or shrinks by if I accept every draft; what the reading and
+  the checks found; each point from the reading you did not act on, with your reason; and
+  what is still open: the items you did not draft and what each is waiting on, the
+  questions for the people who gave the feedback, the collisions you flagged, any finding
+  still open, and any item where you were unsure which way was smallest. An empty list is
+  said out loud.
 
 Log the AI use: tool, date, purpose.
 
 Then the question: for each draft, do I keep it, reword it, take the alternative, or
-reject it? I go through them one at a time, and nothing is settled until I have. If I
-accept every draft unchanged, say so plainly: that means I did not really read them.
+reject it? Wait. I go through them one at a time, and nothing is settled until I have. If
+I accept every draft unchanged, say so plainly: that means I did not really read them.
 Update the response record with my answers; it is the honest account of what I did with
-the advice.
-
-CHECKPOINT: wait. Nothing is settled until I answer.
+the advice. Before I answer the feedback, I check each record line against the place it
+names in my revised document.
 
 ## Rules
 

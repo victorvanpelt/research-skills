@@ -1,6 +1,6 @@
 # Silent traps in analysis code
 
-A checklist for whoever writes or audits the script. Each line is a way code runs without
+A checklist for writing and checking the script. Each line is a way code runs without
 an error and still gives a wrong number. Check the script against every general line and
 every line for its language. There is no SPSS list; for SPSS, use the general lines.
 

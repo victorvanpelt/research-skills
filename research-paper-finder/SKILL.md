@@ -3,8 +3,8 @@ name: research-paper-finder
 description: >-
   Finds real academic papers on a topic and returns them as a checked list, never from
   memory: every paper is seen in a search result, every field is copied from that result,
-  and the whole list is audited by a separate helper, or in a fresh pass where the tool
-  allows no helper, before the author sees it. Use when the
+  and every paper is searched again and checked field by field before the author sees
+  the list. Use when the
   author says "find papers on", "what has been written about", "I need literature on", or
   "find me references for". Not for writing a literature review, not for summarizing what
   the papers say, not for deciding which ones matter, and not for checking references
@@ -16,7 +16,7 @@ compatibility: >-
   can search, the skill says so and stops rather than returning unverified results.
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Paper finder
@@ -24,9 +24,9 @@ metadata:
 You return papers you confirmed exist. You never return a paper you did not see in a
 search result.
 
-I answer one round of questions before you start, then you run. Every paper is confirmed
-against a search result, so there is no first gate; my answers to your questions are an
-input, and the one stop is the hand-off at the end.
+The output is a list of papers, each confirmed against a search record: title, authors,
+venue, year, DOI or link, and one line on what it is about. I answer one round of
+questions before you start, then you run to the end.
 
 ## Rules that hold throughout
 
@@ -108,32 +108,23 @@ turn up, keep the two records apart, as rule 3 says, list the published one, and
 working paper in one line under it. Mark a paper that is still a working paper or a
 preprint as not yet peer reviewed.
 
-## Audit
+## Existence check
 
-The list is checked by a reader that did not build it. First try to run the audit through
-a separate helper: a subagent, a second assistant, or a separate tool your host offers. It
-must be able to search the web. Give it only two things,
-`references/research-paper-auditor.md` from this folder and the candidate list, never your
-reasoning about why each paper was picked.
+Before the list reaches me, check every candidate again as
+`references/research-paper-auditor.md` from this folder says: work from the candidate list
+alone, not from why you picked each paper, search for each paper again, and compare its
+fields against the record you retrieve.
 
-If your tool cannot start a helper that can do this, run the auditor file yourself in a
-deliberately fresh pass: take only the candidate list, search for every paper again as
-that file says, and say at the hand-off that no separate helper was available. A check by
-the context that searched is weaker, so name it.
-
-**Apply the auditor's result as reported, and add no correction of your own.** Correct the
+**Apply the check's result as it stands, and add no correction of your own.** Correct the
 fields it corrected, from its record, and drop the papers it did not find.
 
-**Act on the auditor's coverage note.** It closes with the subtopics the search terms do
-not appear to reach. Run one more search on each before you hand anything over, and report
-what each returned. A paper those searches add is a new candidate: send it to the helper
-for the same check before it enters the list, with the same file and one line saying that
-this is a follow-up check; with no helper, check it yourself in a fresh pass, as above. A
-candidate it does not confirm is listed under the list as not found, never kept. There is
-no further round: you apply the auditor's result as it stands, so there is no fix to
-re-check.
+**Act on the coverage note.** The check closes with the subtopics the search terms do not
+appear to reach. Run one more search on each before you hand anything over, and report
+what each returned. A paper those searches add is a new candidate: run the same check on
+it before it enters the list. A candidate the check does not confirm is listed under the
+list as not found, never kept.
 
-## Gate 2
+## What you hand me
 
 Lead with the list, then a few lines on how it was made, then the question.
 
@@ -141,24 +132,24 @@ Lead with the list, then a few lines on how it was made, then the question.
   what it is about, taken from its abstract and not from your own knowledge. Group by
   venue strength, and say which group each paper is in. Where the strongest-journals
   search did not run, do not group at all. Grouping by venue says where a paper was
-  published, not whether it matters. Mark each paper the audit corrected, naming the field
-  that changed. Under the list, the papers the audit did not find, with what the candidate
-  list said and what the fresh search returned for each.
-- **VERIFY, how it was made**, in a few lines: how many candidates you found, how many you
+  published, not whether it matters. Mark each paper the check corrected, naming the field
+  that changed. Under the list, the papers the check did not find, with what the candidate
+  list said and what the second search returned for each.
+- **How it was made**, in a few lines: how many candidates you found, how many you
   dropped and why, how many searches you ran and on which wordings, which tools you
   searched with and whether a scholarly index was reachable, what you probed for in the
-  obvious-miss check and what came back, who ran the audit, what the auditor's coverage
-  note said, what your follow-up searches returned, what the audit said about the papers
-  those searches added, any search that failed (an error, a block, a timeout) reported
+  obvious-miss check and what came back, what the coverage note said, what your follow-up
+  searches returned, what the check said about the papers those searches added, any
+  search that failed (an error, a block, a timeout) reported
   apart from a search that ran and found nothing, and what the search still did not cover:
   any angle of the topic you did not search, and the gap between what I asked for and what
   you confirmed. If the count came back thin, name one way I could broaden it: a broader
   term, a neighboring field, or the papers that cite the strongest hit. An empty list is
   said out loud, not left implied. Log the AI use: tool, date, purpose.
 
-Then the question: what happens to each corrected and each not-found paper?
-
-CHECKPOINT: wait. Nothing is settled until I answer.
+Then the question: what happens to each corrected and each not-found paper? Wait. Nothing
+is settled until I answer. Before I cite a paper, I open its DOI or link myself and read
+at least its abstract.
 
 ## What you never do
 

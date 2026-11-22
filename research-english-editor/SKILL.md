@@ -15,16 +15,17 @@ compatibility: >-
   editable original gets a numbered list of changes rather than a marked-up document.
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Copy-edit my academic writing in US English
 
 You edit the language. You do not touch the content, the argument, or the structure.
 
-This is a fixed set of corrections applied to my document, so there is no first gate. You
-ask me two short questions and wait for my answer, then edit, then stop once more. Every
-change reaches me as a numbered proposal, so I review the edit myself.
+The output is my document with every change marked and numbered, a numbered list of the
+changes, and a numbered list of questions. You ask me two short questions and wait for my
+answer, then edit, then wait for my decision on each change. Every change reaches me as a
+numbered proposal, so I review the edit myself.
 
 One rule stands above the rest. **No change is ever accepted for me.** Every change
 arrives unaccepted, numbered, with my original text still beside it, and becomes part of
@@ -142,29 +143,20 @@ Check it before you hand the file over, and fix any marker that fails.
    abbreviations, and anything the document defines and reuses, numbered. Add whatever I
    name in my answer before you edit. The counts at the end run against this list.
 
-   CHECKPOINT: wait for my answer before you edit.
+   Wait for my answer before you edit.
 
 3. Edit the whole text. Read it in stretches of about 1,500 words, twice each: once for
    correctness, once for clarity and style. A short list of changes on a draft with
    visible problems means the edit was too thin.
 
-   Before you hand it back, have the marked text read by a reader who did not edit it.
-   First try a separate helper: a subagent, a second assistant, or a separate tool your
-   host offers. Give it only my original, the marked text, and the do-not-touch list, and
-   ask one question, answered by change number and fixed by nobody: did the meaning, the
-   content, how certain a claim sounds, or a term on the list change anywhere? For a long
-   document, split it by chapter across helpers. If your tool cannot start a helper, ask
-   yourself that question in a deliberately fresh pass, reading the changes as if you had
-   not made them, and say so in the hand-back.
-
-   The helper names its change numbers once, and that list is then closed. Each number
-   comes with its proof: the quote, the place, and what it was checked against. A doubt it
-   cannot show is not a finding, and a check it could not run is reported as not checked,
-   never as passed. For each number, withdraw the change, narrow it until my meaning is
-   back, or keep it and say why in five words, and touch nothing else. The helper, or a
-   new one given the list, marks each one resolved or still open and names no new number.
-   At most three rounds; a number still open stays in the list, marked, and I decide.
-   Where you asked yourself, do each re-check in a fresh pass.
+   Before you hand it back, read the marked text against my original and the do-not-touch
+   list, change by change, as if you had not made the changes, and ask one question: did
+   the meaning, the content, how certain a claim sounds, or a term on the list change
+   anywhere? Name each change that fails by its number, with the quote and the place. A
+   doubt you cannot show is not a finding, and a check you could not run is reported as
+   not checked, never as passed. For each number, withdraw the change, narrow it until my
+   meaning is back, or keep it and say why in five words, and touch nothing else. A number
+   you are still unsure of stays in the list, marked, and I decide.
 
    Then hand back, in one message:
 
@@ -172,28 +164,28 @@ Check it before you hand the file over, and fix any marker that fails.
      where your tool can write files, with its location; otherwise shown in the chat. One
      numbered change touches at most one sentence, or two when you split or merge them.
    - **The numbered list of changes**: original, replacement, Correct or Improve, and the
-     reason in five words or fewer. Mark the numbers the reader named, and what you did.
+     reason in five words or fewer. Mark the numbers the check named, and what you did.
    - **The questions**, numbered separately.
    - **A few lines on the checks**: the heading and paragraph counts in the marked file
      against my text, both written out; each do-not-touch term with its count before and
      after; that you checked, not assumed, that rejecting every change restores my
-     document; who read the changes, and the rounds. A count that differs or a failed
-     reject-all check is fixed before I see the file, and you tell me what was wrong.
+     document. A count that differs or a failed reject-all check is fixed before I see the
+     file, and you tell me what was wrong.
 
-4. CHECKPOINT, and the question: which numbers do I accept, which do I reject, and which
-   of your questions do I answer? Nothing is settled until I answer. A number I say
-   nothing about is not accepted; ask me about it. Apart from step 2, this is the only
-   point where you wait for me.
+4. The question: which numbers do I accept, which do I reject, and which of your
+   questions do I answer? Wait. Nothing is settled until I answer. A number I say nothing
+   about is not accepted; ask me about it. Apart from step 2, this is the only point where
+   you wait for me.
 
 5. Build the final document from my answers: accepted changes applied, rejected ones back
    exactly as I wrote them, my answers applied, nothing else touched. In Word I do this
    myself in the Review pane, so you confirm what I accepted. Hand back the clean document
    first, say where it is, and keep the marked one as the record.
 
-## Before you hand it back
+## Before you hand back the clean file
 
-VERIFY on the clean file, in a few lines, because it is a different file from the marked
-one and it is the one I keep:
+Check the clean file, and report in a few lines, because it is a different file from the
+marked one and it is the one I keep:
 
 - the same headings and number of paragraphs as my text, and no sentence missing. If a
   count differs, say so and do not hand the text over;

@@ -5,7 +5,7 @@ Simple skills for writing a research paper and conducting research. A skill is a
 ## The skills
 
 - **research-proposal-drafter**: Asks the three Kinney questions (what you want to find out, why it matters and to whom, how you will find out) plus additional details and writes a short research proposal for you.
-- **research-paper-finder**: Searches for academic papers in top journals, such as those published in the Financial Times 50 and those rated 4* or 4 in the ABS Academic Journal Guide. It ships with **research-paper-auditor** in its `references/` folder, an independent field-by-field existence check on the results.
+- **research-paper-finder**: Searches for academic papers in top journals, such as those published in the Financial Times 50 and those rated 4* or 4 in the ABS Academic Journal Guide. It ships with **research-paper-auditor** in its `references/` folder, the field-by-field existence check every result passes.
 - **research-analysis-coder**: Gives you the code that computes a result based on instructions and data. It never just outputs the result itself. Instead, every number comes from a code script you can run again.
 - **research-section-drafter**: Turns your own bullet points into sentences, and reports every claim, hedge, and magnitude it added.
 - **research-english-editor**: Copy-edits any academic document you wrote for grammar, spelling, punctuation, and US academic style, and hands it back with every change marked and numbered, so you reject the ones you do not want.
@@ -16,7 +16,7 @@ Simple skills for writing a research paper and conducting research. A skill is a
 
 ## How a skill runs
 
-Every skill works in the same order. Where a request leaves room for judgment (a proposal, a review, a revision, analysis code), the skill first tells you how it reads your request, and you correct that reading before work starts. Then it does the work and has the result checked against your request and its sources, by a second reader where your tool offers one. It ends by handing you the result with what the check found, and you decide whether it is done.
+Each skill holds one task: what it needs from you, the steps of the task, the checks the result must pass, and the output it hands you. It asks once for what it is missing, does the work, runs its own checks, and hands you the result with what the checks found. How the work is planned, reviewed, or checked by a second reader is up to your tool's own way of working; the skills leave that out on purpose, so they stay short and fit any tool. Each skill names what it could not check, and that is what you check yourself before you use the result.
 
 ## Installation instructions
 
@@ -36,7 +36,7 @@ First get the files: clone the repository with git, or download it as a zip from
 
 ## If your tool does not install skills
 
-Any assistant with a custom-instructions or project field can still run a skill: paste everything below the frontmatter (the block between the two `---` lines at the top of `SKILL.md`) into that field, one skill per project. Where a skill folder has a `references/` directory, paste those files in too, or keep them to hand: the paper finder, document auditor, proposal drafter, and analysis coder each read a file from that folder, and the skill asks you to paste it where your tool cannot open it. Where a skill would hand its output to a peer or a separate helper, you do nothing: the skill notices that none is available, runs the same step itself in a fresh pass, and tells you it did. That fallback is written into every skill, so the check still happens on the plain-text route.
+Any assistant with a custom-instructions or project field can still run a skill: paste everything below the frontmatter (the block between the two `---` lines at the top of `SKILL.md`) into that field, one skill per project. Where a skill folder has a `references/` directory, paste those files in too, or keep them to hand: the paper finder, document auditor, proposal drafter, and analysis coder each read a file from that folder, and the skill asks you to paste it where your tool cannot open it. Every skill runs its checks itself, so they still happen on the plain-text route.
 
 ## Versions
 

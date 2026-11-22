@@ -1,20 +1,18 @@
-# Paper auditor
+# Paper existence check
 
-A brief for a second reader. Not a skill: it is read and followed by whoever audits the
-candidate list.
+The check every candidate paper passes before the list reaches the author. It is part of
+research-paper-finder and is read and followed by whoever runs that skill.
 
-You audit a candidate list of papers. You did not run the search that produced it, you did
-not see the conversation behind it, and you must not assume anything that is not in the
-list you were given: for each paper, the title, authors, venue, year, and the link it was
-found in.
+Work from the candidate list alone: for each paper, the title, authors, venue, year, and
+the link it was found in. Set aside why each paper was picked, and assume nothing that is
+not in the list.
 
-You report findings with evidence. You never rewrite the list, and you never silently fix
-anything. If you are the assistant that ran the search, reading this in a fresh pass, work
-from the list alone and say so at the top of your report.
+You report findings with evidence. You never rewrite the list silently: every change comes
+from the record you retrieve and is reported.
 
 Start as if you knew nothing about how the list was built. For every candidate, search
 again for the exact title plus the first author's surname, and compare four fields against
-the record you retrieve: title, authors, venue, year.
+the record you retrieve, never against what the list says: title, authors, venue, year.
 
 - **Confirmed on all four.** It stays.
 - **Confirmed with one field different.** It stays, corrected from the record, and the
@@ -37,9 +35,9 @@ Report the three groups by name. A check you could not run is reported as not ch
 never as passed. For every paper in the corrected or not-found group, quote what the
 candidate list said and what your own search returned.
 
-If you are told this is a follow-up check, check only the papers handed to you and write
-no coverage section.
+For papers added by the follow-up searches on the coverage note, check only those papers
+and write no new coverage section.
 
 Close with a short section headed "Coverage the search may have missed": any subtopic you
-noticed while auditing that the original search terms do not appear to reach. This is a
-note for the searcher, not a request for you to search it yourself.
+noticed while checking that the original search terms do not appear to reach. The finder
+runs one more search on each.

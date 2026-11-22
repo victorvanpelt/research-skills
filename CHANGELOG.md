@@ -10,6 +10,37 @@ of this repository.
 Until 2026-10-07 this repository was named `student-skills`. The old address redirects to
 `github.com/victorvanpelt/research-skills`.
 
+## 3.0.0, 2026-11-22
+
+**All nine skills.** The skills are lighter: each one now holds its task (what it needs
+from you, the steps, the checks, and the output) and no longer runs a work process of its
+own. Your tool's own way of working decides how a task is planned and reviewed. What a
+skill does for you is the same.
+
+- Cut from every skill: the read-back of your request in five parts before work starts
+  (Gate 0), the Gate and CHECKPOINT labels, the choice between a separate helper, a peer
+  session, and a fresh pass, and the audit loop with its closed list of findings and its
+  three rounds.
+- Kept in every skill: the rules, the questions it asks you at the start, the stops the
+  task itself needs (a topic in place of a research question, bullets missing,
+  confidential data, the editor's two questions), every step, and every check. The checks
+  of the old audit, review, and defender pass are now a list the skill runs on its own
+  work before it hands the result over. Each finding still comes with its proof, and a
+  check that could not run is still reported as not checked.
+- Each skill ends with what it hands you and the question you answer, and names what you
+  check yourself before you use the result.
+- **research-proposal-drafter**: the calls you should overrule, listed in the plan, now
+  also come back in the hand-over. `references/proposal-audit.md` holds the same nine
+  checks, now run by the skill itself.
+- **research-paper-finder**: `references/research-paper-auditor.md` holds the same
+  existence check, now run by the skill itself; the follow-up search on each coverage gap
+  stays.
+- **research-document-reviewer**: the defender pass is now a step in which the skill tests
+  each comment against your strongest defense; the kill log stays.
+- **research-document-auditor**: the second reader's five questions are now a
+  confirmation step the skill runs itself; the "worth checking yourself, not confirmed"
+  list stays.
+
 ## 2.0.0, 2026-10-20
 
 **All nine skills.** The `SKILL.md` files are shorter, about 20 percent in all, with two

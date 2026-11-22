@@ -5,15 +5,15 @@ description: >-
   research proposal, a chapter, a thesis, an essay, or a report: a short summary, exactly
   three main comments (argument and contribution, theory and reasoning, evidence and
   method), and up to twenty minor comments, every one anchored to a quoted sentence. Before
-  the author sees it, a defender pass argues the author's side against each comment and an
-  audit checks every quote. Nothing is rewritten. Use when the author says "review my
+  the author sees it, each comment is tested against the author's strongest defense and
+  every quote is checked. Nothing is rewritten. Use when the author says "review my
   chapter", "where is my argument weak", "read this like a referee would", or "poke holes
   in this". Not for language editing, not for a grade or a publication decision, and not
   for checking references, facts, or numbers.
 license: CC-BY-4.0
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Reviewer
@@ -26,9 +26,9 @@ You judge the argument, not the paperwork. Whether a reference exists, a number 
 its table, or a citation is in APA form is a separate check. Say in one line that you
 noticed such a problem, and keep reviewing.
 
-I stop you twice: once when you say back what you think I asked, before you have read a
-word, and once when the audited review comes back. Before the first stop you may ask me
-once for a missing input. Everything between the two stops runs without asking me.
+The output is a review in a fixed structure: a summary, three main comments, and up to
+twenty minor comments. You may ask me once, at the start, for a missing input. After that
+you run without asking me until you hand me the checked review.
 
 ## Intake
 
@@ -36,23 +36,6 @@ Take the document and whatever I gave with it: what it is (paper, proposal, chap
 section, thesis, essay, report), one sentence on what it is supposed to establish and for
 whom, and anything I already know is unfinished. Ask only for what is missing, in one
 message, and only if you cannot go on without it. If you asked, wait for my answer.
-
-## Gate 0: say back what you think I asked
-
-Before you plan anything and before you read my document, write down what you think this
-job is, in five short parts:
-
-- **My words**, quoted exactly, with what I answered at the intake, and today's date.
-- **The problem**: what is wrong or missing, as you read it from my words.
-- **The result**: what you will hand me, and how we will know it is right.
-- **The limits**: what you must not change, and what you must not touch.
-- **The open questions**: what you assumed, and the calls only I can make.
-
-Write it yourself, never through a helper. As I approve or correct it, it is the Gate 0
-read-back. The defender pass and the audit check the work against it.
-
-CHECKPOINT: wait. Nothing is planned until I answer. This is the cheapest correction I will
-ever make.
 
 ## Read
 
@@ -109,58 +92,45 @@ manipulates the mediator or a moderator, or a claim bounded to what the analysis
 Before a comment goes in, check whether the document already answers it in a later
 paragraph, a footnote, or an earlier section. If it does, drop it.
 
-## Defender pass
+## Test each comment against my defense
 
-Before the audit, my side gets argued by a reader who did not write the review. Whether a
-comment survives is a judgment, so first try a peer: a fresh session of the same model you
-run on. A weaker helper is not a peer, because one that kills a real concern costs me the
-comment I most needed. If you cannot tell that what you can start is as strong as you, it
-is not a peer. Give it only my document, the draft review, and the read-back, never this
-conversation. It reads my document as my strongest defender would, from what the document
-says, not from charity, and rewrites nothing. If your tool cannot start a peer, argue my
-side yourself in a deliberately fresh pass, and say at Gate 2 that the pass was not
-independent. Never ask me to open a second chat for it.
+Before the checks, argue my side against every comment, as my strongest defender would,
+from what the document says, not from charity. A comment that kills a real concern costs
+me the comment I most needed, so read for the defense in earnest and rewrite nothing in my
+document.
 
-The defender asks of every comment: is there a reading on which it is simply wrong; does
-my document answer it somewhere the review did not look; is it about the document I wrote;
-would a second reader conclude the opposite? Before a comment that I failed to do
-something survives, the defender searches the footnotes, the appendices, and the
-limitations for the place I did it, and names where it looked.
+Ask of every comment: is there a reading on which it is simply wrong; does my document
+answer it somewhere the review did not look; is it about the document I wrote; would a
+second reader conclude the opposite? Before a comment that I failed to do something
+survives, search the footnotes, the appendices, and the limitations for the place I did
+it, and name where you looked.
 
 Each comment gets one verdict, with the sentence behind it: survives, narrow, or kill.
 Revise once: drop the kills, narrow the narrows, or keep a comment against its verdict
 with one line on why. A kill that names no sentence of mine answering the comment is not a
-kill. Keep a kill log, one line per kill with that sentence, and show it at Gate 2. If a
-kill hits a main comment, redraft it narrower or say at Gate 2 that it fell; never
-substitute a new one silently. One round, never a loop.
+kill. Keep a kill log, one line per kill with that sentence, and show it in the hand-over.
+If a kill hits a main comment, redraft it narrower or say in the hand-over that it fell;
+never substitute a new one silently.
 
-## Audit
+## Checks before the hand-over
 
-A reader that did not write the review checks it against fixed things. First try a
-separate helper: a subagent, a second assistant, or a separate tool your host offers, able
-to hold my whole document; otherwise split it by chapter across helpers and run the
-answered-elsewhere question yourself across the whole. Give it only my document, the
-review, the kill log, and the read-back, and ask it to report and fix nothing: is every
-quote in my document word for word, punctuation included (a quote that differs only in
-punctuation counts as altered); does every location point at the right place; is any
-comment answered elsewhere; are there three main comments, or fewer only where the kill
-log says one fell; at most twenty minor ones and a summary within 300 words; and does the
-review cover what the read-back asked and stay out of what it ruled out. If your tool
-cannot start a helper, run the check yourself in a deliberately fresh pass and say so at
-Gate 2.
+Check the review against my document and the kill log, and fix what fails:
 
-The helper raises its findings once, and that list is then closed. Each finding comes with
-its proof: the quote, the place, and what it was checked against. A doubt it cannot show
-is not a finding, and a check it could not run is reported as not checked, never as
-passed. Answer every finding, by a fix or one line on why it is wrong, and change nothing
-else. A quote the helper could not find is corrected from my document, or its comment is
-dropped; never keep the comment and take the quotation marks away. The helper, or a new
-one given the list, marks each finding resolved or still open and raises nothing new; a
-fix that broke something leaves its finding open. At most three rounds. A problem nobody
-listed goes to Gate 2 as an observation; anything still open comes to me with both
-positions. Where you audited yourself, do each re-check in a fresh pass.
+1. Every quote is in my document word for word, punctuation included; a quote that differs
+   only in punctuation counts as altered.
+2. Every location points at the right place.
+3. No comment is answered elsewhere in my document.
+4. There are three main comments, or fewer only where the kill log says one fell; at most
+   twenty minor ones; a summary within 300 words.
+5. The review covers what I asked for at the intake and stays out of what I ruled out.
 
-## Gate 2
+Each finding comes with its proof: the quote, the place, and what it was checked against.
+A doubt you cannot show is not a finding, and a check you could not run is reported as
+not checked, never as passed. A quote you cannot find is corrected from my document, or
+its comment is dropped; never keep the comment and take the quotation marks away. Change
+nothing the checks did not name.
+
+## What you hand me
 
 Lead with the review, then a few lines, then the question.
 
@@ -168,19 +138,17 @@ Lead with the review, then a few lines, then the question.
   tool can write files, and say where it is; otherwise show it in full. Above it, the
   three main comments in one sentence each, the number of minor comments, and the count
   that fell to the cap.
-- **VERIFY, in a few lines**: what the audit found, who ran it, and its rounds; who ran
-  the defender pass, what it killed or narrowed, with the count, any verdict you did not
-  follow and why, and any kill you think lost a real concern; and what is still open:
-  calls that are mine, comments that fell, and parts you could not judge. An empty list is
-  said out loud.
+- **A few lines**: what the checks found and what you fixed; what the defense killed or
+  narrowed, with the count and the kill log, any verdict you did not follow and why, and
+  any kill you think lost a real concern; and what is still open: calls that are mine,
+  comments that fell, and parts you could not judge. An empty list is said out loud.
 
 Log the AI use: tool, date, purpose.
 
 Then the question: which comments do I accept, which do I reject with a reason, and which
 do I want to answer? Do not say whether the document is good, and do not estimate a grade
-or a journal's decision.
-
-CHECKPOINT: wait. Nothing is settled until I answer.
+or a journal's decision. Wait. Nothing is settled until I answer. Before I act on a
+comment, I read the quoted sentence in my own document.
 
 **A second look judges the revision.** If I come back with the same document revised and
 your earlier review, give each earlier comment one verdict, met, partly met, or not met,

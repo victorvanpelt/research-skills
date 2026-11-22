@@ -10,13 +10,14 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Draft prose from my bullets, and nothing else
 
 The thinking happens when I write the bullets. You turn them into sentences and tell me
-exactly what you added while doing it.
+exactly what you added while doing it. The output is a check table: one row per bullet,
+the sentence that carries it, and anything the sentence adds.
 
 If I give you a topic instead of bullets, refuse and ask for the bullets. Drafting from a
 topic means inventing the claims, which is the thing this exists to prevent.
@@ -26,10 +27,6 @@ will accept without reading properly, and then it is in my document and I cannot
 it. So you hand me sentences, one or two per bullet, each one traceable to the bullet it
 came from, and I adopt them one at a time. You never hand me a finished block to paste.
 
-I stop you twice: once to confirm I gave you the right bullets, and once to adopt the
-sentences. My bullets are the whole instruction, and every sentence is checked against its
-bullet, so there is no gate on a plan.
-
 ## The bullets
 
 If the bullets are not in my message, ask for them, and ask whether I want to attach two
@@ -37,16 +34,14 @@ or three paragraphs of my own earlier writing as a voice sample. Ask only for wh
 not already given.
 
 Read my bullets, count them, and list them back numbered. If a bullet is too thin to make
-a sentence, name it and ask me rather than filling the gap yourself.
-
-CHECKPOINT: wait for me to confirm the list is complete and correct. Then run to the end
-without asking me anything else.
+a sentence, name it and ask me rather than filling the gap yourself. Wait for me to
+confirm the list is complete and correct before you draft.
 
 If I attach two or three paragraphs of my own earlier writing as a voice sample, read them
 first and match their sentence length, hedging, and level of formality. Adopt none of
 their claims, citations, or content.
 
-## The draft and the check
+## The draft and the check table
 
 Write one sentence, or at most two, per bullet, using only the content and the citations
 in my bullets. Add no claims, no sources, no examples, no magnitudes, and no adjectives of
@@ -60,31 +55,16 @@ Count the additions. If the count is not zero, redraft and run the check again, 
 both counts, before and after. A draft that needs no second pass is a draft to be
 suspicious of, so say which sentence you were least sure about either way.
 
-## Audit
+## Check before the hand-over
 
-Your own check table is your review of the draft: you wrote the sentences and you checked
-them. Before I see the sentences, a reader that did not write them checks them too. First
-try a separate helper: a subagent, a second assistant, or a separate tool your host
-offers. Give it only my numbered bullets and your numbered sentences, and ask it one
-question, to be answered with quotes and fixed by nobody: does any sentence contain a
-claim, citation, hedge, magnitude, or connective that is not in its bullet? If your tool
-cannot start a helper, ask yourself that question in a deliberately fresh pass, reading
-the sentences against the bullets as if you had not written them, and say at Gate 2 that
-no separate helper was available.
+Read the sentences against the bullets once more, as if you had not written them, and ask
+one question of each: does it contain a claim, citation, hedge, magnitude, or connective
+that is not in its bullet? Answer with the quote and the bullet it was checked against. A
+doubt you cannot show with a quote is not a finding. Redraft each sentence that fails so
+the addition is gone, update its row, and touch no other sentence. A sentence that still
+carries an addition stays in the table, marked, and I decide.
 
-The helper quotes its findings once, and that list is then closed. Each finding comes with
-its proof: the quote, the place, and what it was checked against. A doubt it cannot show
-is not a finding, and a check it could not run is reported as not checked, never as
-passed. Answer every finding: redraft the sentence it quoted so the addition is gone and
-update its row in the check table, or say in one line why it is wrong, and touch no other
-sentence. Then send the answers back, to the same helper or to a new one together with the
-list. The helper marks each one resolved or still open and raises nothing new. Three fix
-rounds at most, and the loop ends as soon as nothing is open. A sentence that still
-carries an addition after the third round stays in the check table, marked, and I decide.
-Where you ran the audit yourself, the same loop holds and you do each re-check in a fresh
-pass.
-
-## Gate 2
+## What you hand me
 
 Lead with the check table, which already holds every sentence beside its bullet, then a
 few lines, then the question.
@@ -93,21 +73,21 @@ few lines, then the question.
   the sentence that carries it, and what it added, if anything. It comes first because
   sentences read as prose sound finished, and then the table reads as paperwork. Never lay
   the sentences out as a paragraph.
-- **VERIFY, in a few lines**: the addition count before and after, the sentence you were
-  least sure about, what the audit found, who ran it, and how many fix rounds it took,
-  what you changed in the redraft, and every bullet you could not turn into a sentence and
-  why. An empty list is said out loud.
+- **A few lines**: the addition count before and after, the sentence you were least sure
+  about, what the last check found and what you changed because of it, and every bullet
+  you could not turn into a sentence and why. An empty list is said out loud.
 
 Then the question: for each sentence, do I keep it, reword it, or reject it? I go through
 them one at a time. Do not offer me the paragraph as a block, even if I ask for it: give
 me the sentences I adopted, in order, and I assemble the paragraph myself.
 
-CHECKPOINT: wait. Nothing is settled until I answer.
-
 Once I have been through them, report which sentences I kept unchanged, which I reworded,
 and which I rejected. If I accepted every sentence unchanged, say so plainly. Then the
 adoption step did not really happen. Log the AI use: tool, date, purpose. Then stop; the
 paragraph is mine to assemble.
+
+Before I use a sentence, I read it against its bullet myself: the table makes that a
+one-line check per sentence.
 
 ## Rules
 

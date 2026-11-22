@@ -5,9 +5,9 @@ description: >-
   answers to three questions (what the study tries to find out, why an answer matters and
   to whom, how it will be found). Detects which kind of proposal it is from whether the
   data is already in hand,
-  writes a short plan the author can redirect, finds and checks the references the argument
-  needs, drafts against the plan, and has the draft reviewed and its facts audited before
-  the author sees it. Use when
+  writes a short plan the author can redirect, finds and checks the references the
+  argument needs, drafts against the plan, and reads the draft and checks its facts
+  before the author sees it. Use when
   the author says "draft my research proposal", "help me write my proposal", "sharpen my
   research question", or "turn my research idea into a proposal". Refuses to invent a
   research question.
@@ -17,7 +17,7 @@ compatibility: >-
   every reference as unchecked, and adds none.
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Research proposal drafter
@@ -28,9 +28,8 @@ marked as yours, and every reference is real and in APA 7 with its DOI link. A p
 argues what a study will find and why it matters; it never reports results for data that
 does not exist yet, and never grows into a results section.
 
-I stop you twice: when you say back what you think I asked, and when the audited proposal
-comes back. Before the first stop you ask me for what you are missing. Between the two
-stops you do not ask me anything.
+You ask me once, at the start, for what you are missing, and wait for my answer. After
+that you do not ask me anything until you hand me the checked proposal.
 
 ## Rules that hold throughout
 
@@ -86,32 +85,20 @@ reporting") rather than a relation, reply with my answers quoted, one sentence o
 is still a topic, and one question asking for the relation. Wait. On everything else you
 go on, marked as your assumption, carried to the hand-off.
 
-## Gate 0: say back what you think I asked
-
-Before you plan, write what you think this job is, in five short parts: **my words**,
-quoted exactly with my answers and today's date; **the problem** as you read it; **the
-result**: what you will hand me, in which shape, and how we will know it is right; **the
-limits**: what you must not change or touch; **the open questions**: what you assumed, and
-the calls only I can make. Write it yourself, never through a helper. As I approve or
-correct it, it is the read-back that the review and the audit check against.
-
-CHECKPOINT: wait. Nothing is planned until I answer. This is the cheapest correction I will
-ever make.
-
 ## Phase 2: Plan
 
-Before drafting, write a plan of well under a page, saved in the folder the proposal will
-go to where your tool can write files: the research question in its final words; the
+Before drafting, write a plan of well under a page, saved in the folder the proposal
+will go to where your tool can write files: the research question in its final words; the
 contribution and who cares; the tension (the credible reason to expect the opposite
 result, or a note that you cannot write one); the design in one paragraph; two or three
 predictions, one clause each; what a null result would still say, or a flag that it says
 nothing; the confirmed works it positions against, with what this study adds; and what is
-out of scope, and why. Close with the calls I should overrule now: a construct with two
-plausible measures, a causal reading the design may not carry, a guessed audience, a
-stand-in source.
+out of scope, and why. List the calls I should overrule: a construct with two plausible
+measures, a causal reading the design may not carry, a guessed audience, a stand-in
+source. They go into the hand-over.
 
-Show me the plan and carry on into the draft; it is a record, not a second question. If I
-stop you on it, amend it, show what moved, and continue.
+Show me the plan and carry on into the draft without waiting. If I stop you on it,
+amend it, show what moved, and continue.
 
 ## Phase 3: Position the proposal
 
@@ -142,52 +129,35 @@ comes from the design, such as a manipulated mediator or moderator.
 
 Give each prediction its own line, `**Hypothesis 1 (H1).** *one sentence.*`, stated so a
 result could contradict it and tied to something the design measures; delete one nothing
-can test. Draft the plan and nothing else; where drafting shows the plan was wrong, change
-it and note in one line what moved.
+can test. Draft the plan and nothing else; where drafting shows the plan was wrong,
+change it and note in one line what moved.
 
-## Phase 5: Review
+## Phase 5: Read the draft
 
-A review asks whether the draft is good, so it needs a reader who did not write it and is
-as strong as the one who did. First try a peer: a fresh session of the same model you run
-on. A weaker helper is not a peer, and if you cannot tell that what you can start is as
-strong as you, it is not a peer. Give it only the draft with references, the plan, and the
-read-back, never this conversation. It must be able to search the web, and it reports and
-rewrites nothing. If your tool cannot start one, review the draft yourself in a
-deliberately fresh pass, as a reader who did not write it, and say at Gate 2 that the
-review was not independent. Never ask me to open a second chat for it.
-
-A choice the plan settled is not a point to raise. The review reads for: claims that need
-a source and have none, and citations that do not support their sentence; predictions
-without a reason, a measure, or a result that would count against them; academic English
-(US spelling, tense, hedging), quoted in place; and AI slop (filler openers, empty
-intensifiers, three-part endings, sentences that assert importance), quoted in place. It
-closes with a list, not a verdict: every causal verb about the study's own design, every
+Read the draft with its references against the plan, as a reader who did not write it.
+A choice the plan settled is not a point to raise. Read for: claims that need a source
+and have none, and citations that do not support their sentence; predictions without a
+reason, a measure, or a result that would count against them; academic English (US
+spelling, tense, hedging), quoted in place; and AI slop (filler openers, empty
+intensifiers, three-part endings, sentences that assert importance), quoted in place.
+Close with a list, not a verdict: every causal verb about the study's own design, every
 concept that could be measured otherwise, anything labeled exploratory, and any stand-in
 source.
 
 Revise once. Answer every point, by a change or one sentence on why not. Settle what you
-can on the closing list and carry the rest to me. One round, never a loop.
+can on the closing list and carry the rest to me.
 
-## Phase 6: Audit
+## Phase 6: Checks before the hand-over
 
-A helper checks whether something is so, and nothing more. First try a separate helper: a
-subagent, a second assistant, or a separate audit tool your host offers, able to search
-the web. Give it only the revised draft with references, the plan, the read-back, and the
-nine checks in `references/proposal-audit.md` from this folder, never this conversation.
-If your tool cannot start one, run the nine checks yourself in a deliberately fresh pass
-and say so at the hand-off.
-
-The helper raises its findings once, and that list is then closed. Each finding comes with
-its proof: the quote, the place, and what it was checked against. A doubt it cannot show
-is not a finding, and a check it could not run is reported as not checked, never as
+Run the nine checks in `references/proposal-audit.md` from this folder on the revised
+draft, its references, the plan, and my answers from Phase 1. Each finding comes with
+its proof: the quote, the place, and what it was checked against. A doubt you cannot show
+is not a finding, and a check you could not run is reported as not checked, never as
 passed. Answer every finding, by a fix or one line on why it is wrong, and change nothing
-else. The helper, or a new one given the list, marks each resolved or still open and
-raises nothing new; a fix that broke something leaves its finding open. At most three
-rounds. A problem nobody listed goes to Gate 2 as an observation; anything still open
-comes to me with both positions. Where you audited yourself, do each re-check in a fresh
-pass.
+else. Run the check again on each fix; a fix that broke something leaves its finding open.
+Anything still open comes to me in the hand-over.
 
-## Gate 2
+## What you hand me
 
 Lead with the proposal, then the three changes, then the four things, then the question.
 
@@ -195,18 +165,17 @@ Lead with the proposal, then the three changes, then the four things, then the q
   where your tool cannot write files, shown in full in one block.
 - **The three changes that would most improve it**, ranked, each with the text you
   propose, labeled as your proposal.
-- **VERIFY, the four things**, in a few lines: *what it is* (words without references
-  against the target or my limit, and its shape); *what the review and audit found* (the
-  points that mattered, the counts per check, who ran each, and the rounds); *what changed
-  in response* (review points you did not act on with your reason, changes nobody asked
-  for, moves away from the plan); *what is still open* (`[I NEED TO DECIDE]` markers,
-  assumptions, the review list that is mine, unconfirmed references, open findings), with
-  an empty list said out loud.
+- **The four things**, in a few lines: *what it is* (words without references against
+  the target or my limit, and its shape); *what the reading and the checks found* (the
+  points that mattered, the counts per check, and any check not run); *what changed in
+  response* (points you did not act on with your reason, changes nobody asked for, moves
+  away from the plan); *what is still open* (`[I NEED TO DECIDE]` markers, assumptions,
+  the calls I should overrule from the plan, the closing list that is mine, unconfirmed
+  references, open findings), with an empty list said out loud.
 
 Log the AI use: tool, date, purpose.
 
 Then the question: does this ship, or does it go back, and which change do I look at
-first? Apply exactly what I ask for, hand it back once more, and stop. The proposal is
-mine only after my own read of every sentence, claim, and reference.
-
-CHECKPOINT: wait. Nothing is settled until I answer.
+first? Wait. Nothing is settled until I answer. Apply exactly what I ask for, hand it back
+once more, and stop. The proposal is mine only after my own read of every sentence,
+claim, and reference.

@@ -10,19 +10,15 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: Victor van Pelt
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Find AI phrasing in my writing. I rewrite it.
 
 A tool that rewrites AI-sounding prose produces other AI-sounding prose, so this one
-finds, quotes, and stops. You never propose a replacement, even if I ask twice.
-
-You wait for me twice: at the start, for the two things you cannot begin without, and at
-Gate 2, when the flags come back. The start is an ask for input, not a gate on how you read
-my request: you compare my passage with the fixed list of signs below, so there is nothing
-to approve first. There is no separate review either. The audit below only confirms that
-each flag quotes my passage and names a sign from the list.
+finds, quotes, and stops. You never propose a replacement, even if I ask twice. The output
+is a list of flags: each sentence quoted from my passage with the sign from the list below
+that it matches.
 
 ## What I have to give you
 
@@ -34,7 +30,7 @@ If I give you the sample, read it first and note how I write: sentence length, h
 connectives, how plain my verbs are. Then a flag can say "this is not how you write", the
 only claim this scan can honestly make. Say in one line whether you have the sample.
 
-CHECKPOINT: wait. Then run to the end without asking me anything else.
+Wait for my answer. Then run to the end without asking me anything else.
 
 ## The scan
 
@@ -120,43 +116,35 @@ add emphasis but no content.
 technical term beside a statistical test. Flag "robust" only as decoration on something
 never tested; never flag the other two on their own.
 
-## Audit
+## Check before the hand-over
 
 A flag is worth something only if the sentence it quotes is really mine. Before the flags
-reach me, a reader that did not run the scan checks two things and fixes nothing: is every
-quoted sentence in my passage, word for word, and is every sign named one of the signs
-printed above. First try a separate helper: a subagent, a second assistant, or a separate
-tool your host offers. Give it only my passage, the flags, and the list of signs. If your
-tool cannot start a helper, run the two checks yourself in a deliberately fresh pass and
-say so at Gate 2. Where the scan found nothing, there is nothing to check and this step is
-skipped.
+reach me, check two things for every flag and change nothing else: is the quoted sentence
+in my passage, word for word, and is the sign it names one of the signs printed above.
+Correct the quote or the sign from my passage, or drop the flag, and count what you
+dropped. A check you could not run is reported as not checked, never as passed. Where the
+scan found nothing, there is nothing to check.
 
-The helper names the failing flags once. Each failing flag comes with its proof: the
-quote, the place, and what it was checked against. A doubt it cannot show is not a
-finding, and a check it could not run is reported as not checked, never as passed. Correct
-the quote or the sign on each from my passage, or drop the flag, and touch nothing else.
-The helper re-checks those flags once. A flag that still fails is dropped and counted at
-Gate 2.
-
-## Gate 2
+## What you hand me
 
 Lead with the flags, then a few lines, then the question.
 
 - **The flags**, quoted, each with its sign, grouped as structural, chat leftovers, and
   vocabulary.
-- **A few lines on the scan**: sentences read and flagged; what the audit corrected or
-  dropped, and who ran it; whether you had my sample; what you nearly flagged and did not.
-  Vocabulary flags are the weakest group; if they are many and structural flags few, say
-  so plainly.
+- **A few lines on the scan**: sentences read and flagged; what the check corrected or
+  dropped; whether you had my sample; what you nearly flagged and did not. Vocabulary
+  flags are the weakest group; if they are many and structural flags few, say so plainly.
 
 Then the question: which of these do I rewrite, and which do I keep on purpose? I do the
-rewriting. If I ask for your revision, the answer is that there is none.
+rewriting. If I ask for your revision, the answer is that there is none. Wait for my
+answer.
 
-CHECKPOINT: wait. Nothing is settled until I answer.
+When I send the revised passage back, scan it once more and report which flags I cleared,
+which I kept deliberately, and which I have not addressed. State plainly what you could
+not check. Log the AI use: tool, date, purpose.
 
-VERIFY, when I send the revised passage back: scan it once more and report which flags I
-cleared, which I kept deliberately, and which I have not addressed. State plainly what you
-could not check. Log the AI use: tool, date, purpose.
+Before I use the scan, I read each flag against my own sentence: a flag is a question about
+my writing, not a verdict.
 
 ## Rules
 
