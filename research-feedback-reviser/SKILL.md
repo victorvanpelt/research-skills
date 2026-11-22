@@ -140,7 +140,8 @@ Each finding comes with its proof: the quote, the place, and what it was checked
 A doubt you cannot show is not a finding, and a check you could not run is reported as
 not checked, never as passed. Answer every finding, by a fix or one line on why it is
 wrong, and change nothing else. Run the check again on each fix; a fix that broke
-something leaves its finding open. Anything still open comes to me in the hand-over.
+something leaves its finding open. Anything still open comes to me in the hand-over, with
+both positions.
 
 ## What you hand me
 

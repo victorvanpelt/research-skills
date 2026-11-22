@@ -88,11 +88,12 @@ Lead with the script, then a few lines on how it was made, then the question.
   tool can write files, and say where it is; where it cannot, show it in full. Add one
   line on what it computes and how to run it.
 - **A few lines on how it was made**: what the checks found and what you changed; that
-  the script runs top to bottom from a clean start, and that nothing in it depends on this
+  the script runs top to bottom from a clean start, that every function, argument, and
+  option you used exists in that language, and that nothing in it depends on this
   conversation; what you changed because my instructions conflicted with the data or with
   each other; and what is still open: any choice I have to make (how missing values are
   handled, which cases are excluded, which specification), stated as a choice and not
-  filled in for me. Name anything you were not certain about instead of writing
+  filled in for me, and any check finding you could not resolve, with both positions. Name anything you were not certain about instead of writing
   plausible-looking code around it, and say plainly what you could not check. An empty
   list is said out loud.
 

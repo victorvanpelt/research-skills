@@ -35,7 +35,8 @@ not already given.
 
 Read my bullets, count them, and list them back numbered. If a bullet is too thin to make
 a sentence, name it and ask me rather than filling the gap yourself. Wait for me to
-confirm the list is complete and correct before you draft.
+confirm the list is complete and correct before you draft. Then run to the end without
+asking me anything else.
 
 If I attach two or three paragraphs of my own earlier writing as a voice sample, read them
 first and match their sentence length, hedging, and level of formality. Adopt none of

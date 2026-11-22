@@ -122,7 +122,8 @@ Check the review against my document and the kill log, and fix what fails:
 3. No comment is answered elsewhere in my document.
 4. There are three main comments, or fewer only where the kill log says one fell; at most
    twenty minor ones; a summary within 300 words.
-5. The review covers what I asked for at the intake and stays out of what I ruled out.
+5. The review covers what I asked for at the intake and stays out of anything I asked you
+   to leave out.
 
 Each finding comes with its proof: the quote, the place, and what it was checked against.
 A doubt you cannot show is not a finding, and a check you could not run is reported as
@@ -141,7 +142,8 @@ Lead with the review, then a few lines, then the question.
 - **A few lines**: what the checks found and what you fixed; what the defense killed or
   narrowed, with the count and the kill log, any verdict you did not follow and why, and
   any kill you think lost a real concern; and what is still open: calls that are mine,
-  comments that fell, and parts you could not judge. An empty list is said out loud.
+  comments that fell, parts you could not judge, and any check finding you could not
+  resolve, with both positions. An empty list is said out loud.
 
 Log the AI use: tool, date, purpose.
 

@@ -122,7 +122,7 @@ fields it corrected, from its record, and drop the papers it did not find.
 appear to reach. Run one more search on each before you hand anything over, and report
 what each returned. A paper those searches add is a new candidate: run the same check on
 it before it enters the list. A candidate the check does not confirm is listed under the
-list as not found, never kept.
+list as not found, never kept. There is no further round after these follow-up searches.
 
 ## What you hand me
 
