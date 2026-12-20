@@ -97,8 +97,8 @@ out of scope, and why. List the calls I should overrule: a construct with two pl
 measures, a causal reading the design may not carry, a guessed audience, a stand-in
 source. They go into the hand-over.
 
-Show me the plan and carry on into the draft without waiting. If I stop you on it,
-amend it, show what moved, and continue.
+Show me the plan and wait for my yes before you draft. If I change it, amend it, show
+what moved, and start the draft once I agree.
 
 ## Phase 3: Position the proposal
 
