@@ -17,7 +17,7 @@ compatibility: >-
   reports those checks as not run rather than guessing.
 metadata:
   author: Victor van Pelt
-  version: 3.1.0
+  version: 3.1.1
 ---
 
 # The check before you submit

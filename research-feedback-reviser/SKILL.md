@@ -17,7 +17,7 @@ compatibility: >-
   and adds no new reference.
 metadata:
   author: Victor van Pelt
-  version: 3.1.0
+  version: 3.1.1
 ---
 
 # Work through feedback without losing control of it
@@ -121,7 +121,8 @@ a response record with one line per item.
   else's decision stays undrafted and says so.
 - **Never cite from memory.** Where a draft cites a source that is not already in my
   document, confirm it exists in Crossref, OpenAlex, or on the publisher's page, say where
-  you checked, and list it as an addition.
+  you checked, and list it as an addition. Where your tool cannot search the web, say so
+  and add no new reference.
 - **Mechanism.** Where a comment asks for evidence of a mechanism, a mediation analysis on
   a measured mediator may be offered as supporting evidence, never as proof of the
   mechanism; say what design would test it.

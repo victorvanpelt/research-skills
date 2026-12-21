@@ -16,7 +16,7 @@ compatibility: >-
   can search, the skill says so and stops rather than returning unverified results.
 metadata:
   author: Victor van Pelt
-  version: 3.1.0
+  version: 3.1.1
 ---
 
 # Paper finder
@@ -36,7 +36,7 @@ year, DOI or link, and one line on what it is about.
    gives you for finding academic work. Prefer them in this order, and use more than one
    where that helps:
    1. A paper-search tool or connector that is already set up: a scholarly search service,
-      a library or database connection, a reference manager.
+      or a library or database connection.
    2. An open scholarly index you can query directly, such as Crossref or OpenAlex. It
       needs no account and returns exact metadata.
    3. Plain web search and page fetch.

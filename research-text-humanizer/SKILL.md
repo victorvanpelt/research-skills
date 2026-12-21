@@ -10,7 +10,7 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: Victor van Pelt
-  version: 3.1.0
+  version: 3.1.1
 ---
 
 # Find AI phrasing in my writing. I rewrite it.
@@ -60,6 +60,8 @@ sounds machine-written, not everything that could be tightened.
 - "Key" and "significant" on their own: they are ordinary academic words, and
   "significant" is a technical term beside a statistical test. Flag "robust" only as
   decoration on something never tested.
+- "Associated with" or "related to" where the sentence reports or predicts that two things
+  go together. It is the right wording there, and a causal verb would claim too much.
 
 ## Rules
 

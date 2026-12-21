@@ -16,7 +16,9 @@ Check it before you hand the file over, and fix any marker that fails.
 ## Word (.docx)
 
 Real Word tracked changes: each change a deletion plus an insertion carrying the change
-number, so rejecting it gives my own sentence back exactly. If your tool cannot write
+number, so rejecting it gives my own sentence back exactly. The changes carry my name as
+their author, or `Author` where my document names none, never the name of a tool. If your
+tool cannot set that name, say so in your first message. If your tool cannot write
 tracked changes, say so in your first message, before you edit, and use the Markdown
 route. Never hand back a Word file that looks clean but was rewritten.
 
@@ -36,6 +38,11 @@ The data was analyzed using SPSS.
 Every marker sits on its own line, and the whole line is rewritten even for a one-word
 fix, because a `%` mid-line eats the rest of my text. Never touch math, a command, a
 citation key, or a code environment.
+
+Where one line needs more than one change, use one block for that line and put the number
+of every change in all three markers: `% [1, 2] BEGIN`, `% [1, 2] INS`, `% [1, 2] END`.
+The new line then holds all these changes. The numbered list still shows each change on
+its own, so I can accept one and reject the other.
 
 ## Markdown, plain text, or text pasted in the chat
 

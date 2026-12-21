@@ -30,8 +30,9 @@ The nine checks report; the fixes follow in the skill:
 7. **The proposal agrees with itself.** The summary claims nothing the sections below it
    do not. A number that appears more than once, such as the sample size, is the same each
    time. Every hypothesis label used anywhere is one the proposal defines.
-8. **Tests and predictions match.** Every planned test answers a prediction, and every
-   prediction has a test. Name each one without a partner.
+8. **Tests and predictions match.** Every planned test answers a prediction or an open
+   question, and every prediction or open question has a test. Name each one without a
+   partner.
 9. **Claims about cited papers.** For at most five claims the proposal makes about what a
    cited paper found, quote the passage from the paper with its page. Where you cannot
    reach the full text, mark the claim not checked.

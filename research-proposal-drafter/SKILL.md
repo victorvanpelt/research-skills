@@ -17,7 +17,7 @@ compatibility: >-
   every reference as unchecked, and adds none.
 metadata:
   author: Victor van Pelt
-  version: 3.1.0
+  version: 3.1.1
 ---
 
 # Research proposal drafter
@@ -29,7 +29,8 @@ data that does not exist yet, and never grows into a results section.
 
 **Out.** A plan I agree to, then a proposal of 700 to 1,000 words (one to two A4 pages),
 counted without the reference list: one Markdown (.md) document in US English, References
-last, in which the research question is mine and everything you propose is marked as yours.
+last, in which the research question is mine. What you proposed is listed in the hand-over,
+not marked in the document.
 
 You ask me once, at the start, for what you are missing, and wait; you ask again only when
 my first answer is still a topic. You then wait once more,
@@ -52,7 +53,7 @@ Ask the three questions with their bars, and only for what I have not given you.
   future tense and ends with what I will fix in advance (hypotheses, sample size, main
   test).
 - **Yes, the data exists**: the expected-findings section becomes a short finding, taken
-  from what I gave you and labeled *preliminary* (direction, mechanism, one alternative
+  from the results I gave you and labeled *preliminary* (direction, mechanism, one alternative
   you can rule out, what the design cannot claim). Never a results section.
 - **Neither, still an idea**: a short, honest design section that names what must be
   decided first.
@@ -67,7 +68,7 @@ it and quote the sentences you used.
 **One thing blocks the work.** If answer 1 names a topic ("something about sustainability
 reporting") rather than a relation, reply with my answers quoted, one sentence on why it
 is still a topic, and one question asking for the relation. Wait. On everything else you
-go on, marked as your assumption, carried to the hand-off.
+go on with an assumption and list it in the hand-over.
 
 ## Phase 2: Plan
 
@@ -79,8 +80,8 @@ go to where your tool can write files:
 - the tension: the credible reason to expect the opposite result, or a note that you
   cannot write one;
 - the design in one paragraph;
-- two or three predictions, one clause each, and what a null result would still say, or a
-  flag that it says nothing;
+- two or three predictions, or open questions where rule 4 asks for them, one clause each,
+  and what a null result would still say, or a flag that it says nothing;
 - the works it positions against, confirmed as Phase 3 says, with what this study adds;
 - what is out of scope, and why;
 - the calls I should overrule: a construct with two plausible measures, a causal reading
@@ -96,8 +97,10 @@ closest prior studies; three to six usually serve. Every candidate, whether you 
 or I gave it to you, comes from a real search hit, never from memory, and is confirmed in
 a scholarly index such as Crossref or OpenAlex, or on the publisher's page, with the DOI
 copied from that record. No resolvable DOI means not yet confirmed. Drop nothing of mine
-silently; tell me what does not resolve. Under the list, mark each entry as mine or yours
-and where you confirmed it. A claim with no confirmed source gets no reference; say so.
+silently; tell me what does not resolve. In the hand-over, say for each entry whether it
+was mine or yours and where you confirmed it. A claim with no confirmed source gets no
+reference; say so. Where your tool cannot search the web, say so, add no reference, and
+report each of mine as unchecked.
 
 ## Phase 4: Draft
 
@@ -128,8 +131,8 @@ me in the hand-over, with both positions.
 ## Rules that hold throughout
 
 1. The research question is mine. If it is missing, ask for it and wait. Everything else
-   (audience, theory, design, measures, contribution, references) you may propose, labeled
-   as your proposal.
+   (audience, theory, design, measures, contribution, references) you may propose, and you
+   list each proposal in the hand-over.
 2. Never add a reference you have not confirmed exists. A thin list is acceptable; an
    invented entry is not. The list is mandatory, in APA 7 with DOI links
    (https://doi.org/...).
@@ -138,7 +141,9 @@ me in the hand-over, with both positions.
    result, cited.
 4. Give each prediction its own line, `**Hypothesis 1 (H1).** *one sentence.*`, stated so
    a result could contradict it and tied to something the design measures; delete one
-   nothing can test.
+   nothing can test. Each prediction has a direction, comes after the theory behind it, and
+   never says that there is no effect. Where theory pulls equally both ways, so that you
+   cannot defend one direction, write an open question under my research question instead.
 5. A mediation analysis on a measured mediator (a process variable the study observes but
    does not manipulate) is supporting process evidence at best, and only where its
    assumptions hold; never present it as the test of the mechanism. Stronger evidence
@@ -160,9 +165,10 @@ me in the hand-over, with both positions.
    target or my limit, and its shape); *what the reading and the checks found* (the points
    that mattered, the counts per check, and any check not run); *what changed in response*
    (points you did not act on with your reason, changes nobody asked for, moves away from
-   the plan); *what is still open* (`[I NEED TO DECIDE]` markers, assumptions, the calls I
-   should overrule from the plan, the closing list that is mine, unconfirmed references,
-   open findings), with an empty list said out loud. Log the AI use: tool, date, purpose.
+   the plan); *what is still open* (`[I NEED TO DECIDE]` markers, what you proposed,
+   assumptions, the calls I should overrule from the plan, the closing list that is mine,
+   unconfirmed references, open findings), with an empty list said out loud. Log the AI
+   use: tool, date, purpose.
 4. **The question**: does this ship, or does it go back, and which change do I look at
    first? Wait. Nothing is settled until I answer. Apply exactly what I ask for, hand it
    back once more, and stop. The proposal is mine only after my own read of every

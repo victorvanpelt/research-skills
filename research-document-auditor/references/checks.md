@@ -99,7 +99,8 @@ cannot, write the arithmetic out in full. A total you only read is not checked, 
 recomputation you cannot show is reported as not run, never as a mismatch. Where I gave
 you my data output, compare every number in the tables and text against it and quote both;
 a disagreement is Major even where the document agrees with itself. A check that needs
-data you do not have is not run; say what you would need.
+data you do not have is not run; say what you would need. Never open a raw data file
+yourself: only code may read it, and that code prints no rows.
 
 **Check 4: consistency.** Terms used in more than one sense, variables named differently
 in different chapters, a hypothesis stated one way early and another way in the results,

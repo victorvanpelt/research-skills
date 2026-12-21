@@ -10,6 +10,30 @@ of this repository.
 Until 2026-10-07 this repository was named `student-skills`. The old address redirects to
 `github.com/victorvanpelt/research-skills`.
 
+## 3.1.1, 2026-12-21
+
+Seven skills have small repairs. The document reviewer and the section drafter stay at
+3.1.0.
+
+- **research-english-editor**: two or more changes on one LaTeX line share one block that
+  carries all their numbers. Tracked changes in Word carry your name, never a tool's.
+- **research-text-humanizer**: "associated with" and "related to" are not flagged where the
+  sentence reports or predicts that two things go together.
+- **research-analysis-coder**: the skill may now run its script and replace the script's
+  output files. It never opens the data file itself and never prints its rows; only the
+  script reads it. A number comes only from the output of a run, and the hand-over says
+  whether the script was run. A changed script runs again in full, output files are never
+  edited by hand, and a result that misses what you expected is shown to you, never fitted.
+- **research-document-auditor**: it never opens a raw data file itself; only code reads it.
+- **research-proposal-drafter**: a prediction has a direction and a theory behind it, and
+  never predicts that there is no effect; where theory pulls equally both ways, it becomes
+  an open question. What the skill proposed is listed in the hand-over, no longer marked in
+  the document. The text now says what happens without web search.
+- **research-paper-finder**: a reference manager is no longer among the tools it searches
+  first.
+- **research-feedback-reviser**: the text now says what happens without web search.
+- **README**: the installation steps fit any app that takes skills.
+
 ## 3.1.0, 2026-12-21
 
 **All nine skills.** Each `SKILL.md` is shorter and has the same order: what goes in, what

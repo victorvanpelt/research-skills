@@ -22,15 +22,15 @@ Each skill holds one task: what it needs from you, the steps of the task, the ch
 
 First get the files: clone the repository with git, or download it as a zip from GitHub (Code > Download ZIP) and unpack it. Every skill is one self-contained folder. You can either copy all of them or only the ones you want.
 
-**In the Claude app (web or desktop):**
+**In an app that takes skills as a zip (such as the Claude app, web or desktop):**
 
 1. Zip one skill folder, with the folder itself as the top level inside the zip.
-2. In Claude's settings, you can upload the zip in the skills section.
-3. To use, start the task in any chat. If Claude answers without using the skill, name it explicitly (e.g., "use research-paper-finder").
+2. In the app's settings, you can upload the zip in the skills section.
+3. To use, start the task in any chat. If the app answers without using the skill, name it explicitly (e.g., "use research-paper-finder").
 
 **In a CLI (a tool that runs in your terminal, such as Claude Code):**
 
-1. Copy the skill folder into the tool's skills directory, for example `~/.claude/skills/research-proposal-drafter/`.
+1. Copy the skill folder into the tool's skills directory, for example `~/.claude/skills/research-proposal-drafter/` in Claude Code.
 2. If you are unsure where your skills are supposed to be located, open a chat in the terminal and ask your agent to install the skill using the path to where your zip is located.
 3. Restart the tool and start the task or name the skill explicitly.
 
