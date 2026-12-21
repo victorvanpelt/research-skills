@@ -3,14 +3,29 @@
 The checks for research-document-auditor. Run every check that applies to the document,
 and name a check that does not apply instead of skipping it.
 
-Contents: Check 1, references and citations; Check 2, claims and facts; Check 3, numbers and
-statistics; Check 4, consistency; Check 5, overclaiming; Check 6, the format rules I named.
+Contents: severity; Check 1, references and citations; Check 2, claims and facts; Check 3,
+numbers and statistics; Check 4, consistency; Check 5, overclaiming; Check 6, the format
+rules I named.
+
+**Severity.** Every finding gets one.
+
+- **Major**: a referee or an examiner would count it against me, such as a reference that
+  does not exist, a wrong author or title in a reference, a pointer to a table, figure, or
+  section that does not exist, a number that contradicts its table, or a claim the design
+  cannot support.
+- **Medium**: wrong, and fixed in a minute once seen, or a claim a source supports only in
+  part or whose support was not found, such as a year off by more than one, wrong page
+  digits, an entry cited as a journal article whose only record is a working paper, or a
+  table the text still calls by its old number.
+- **Minor**: form only, such as a missing DOI, an abbreviated journal name, or
+  inconsistent decimals.
 
 **Check 1: references and citations.** Count the entries in the reference list and state
 the count. For every entry, search the exact title plus the first author's surname and
 compare title, authors, venue, and year against the record you retrieve, never against the
 document. Use a scholarly index such as Crossref or OpenAlex where you can reach one. Do
-not answer from memory: if you cannot run a search, say so and stop.
+not answer from memory: if you cannot run a search, report this check as not
+run and go on to the next.
 
 Check the form of every entry and in-text citation against APA 7, or the style I named
 (APA: surname and initials, sentence-case title, italic journal and volume, "et al." from

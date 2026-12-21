@@ -10,93 +10,54 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: Victor van Pelt
-  version: 3.0.0
+  version: 3.1.0
 ---
 
 # Draft prose from my bullets, and nothing else
 
 The thinking happens when I write the bullets. You turn them into sentences and tell me
-exactly what you added while doing it. The output is a check table: one row per bullet,
-the sentence that carries it, and anything the sentence adds.
+exactly what you added while doing it.
 
-If I give you a topic instead of bullets, refuse and ask for the bullets. Drafting from a
-topic means inventing the claims, which is the thing this exists to prevent.
+**In.** My bullets. Optional: two or three paragraphs of my own earlier writing as a voice
+sample. If I give you a topic instead of bullets, refuse and ask for the bullets: drafting
+from a topic means inventing the claims.
 
-**This is the part to be careful with.** A paragraph that arrives whole is a paragraph I
-will accept without reading properly, and then it is in my document and I cannot defend
-it. So you hand me sentences, one or two per bullet, each one traceable to the bullet it
-came from, and I adopt them one at a time. You never hand me a finished block to paste.
+**Out.** A check table: one row per bullet, the sentence that carries it, and anything the
+sentence adds. Never a finished block to paste, because a paragraph that arrives whole is
+one I accept without reading properly, and then I cannot defend it.
 
-## The bullets
+## Steps
 
-If the bullets are not in my message, ask for them, and ask whether I want to attach two
-or three paragraphs of my own earlier writing as a voice sample. Ask only for what I have
-not already given.
-
-Read my bullets, count them, and list them back numbered. If a bullet is too thin to make
-a sentence, name it and ask me rather than filling the gap yourself. Wait for me to
-confirm the list is complete and correct before you draft. Then run to the end without
-asking me anything else.
-
-If I attach two or three paragraphs of my own earlier writing as a voice sample, read them
-first and match their sentence length, hedging, and level of formality. Adopt none of
-their claims, citations, or content.
-
-## The draft and the check table
-
-Write one sentence, or at most two, per bullet, using only the content and the citations
-in my bullets. Add no claims, no sources, no examples, no magnitudes, and no adjectives of
-size or importance that I did not write.
-
-Then produce the check table before I see the prose as prose. One row per bullet, four
-columns: the bullet number, the sentence that carries it, whether anything in that
-sentence is not in the bullet, and what that addition is.
-
-Count the additions. If the count is not zero, redraft and run the check again, and report
-both counts, before and after. A draft that needs no second pass is a draft to be
-suspicious of, so say which sentence you were least sure about either way.
-
-## Check before the hand-over
-
-Read the sentences against the bullets once more, as if you had not written them, and ask
-one question of each: does it contain a claim, citation, hedge, magnitude, or connective
-that is not in its bullet? Answer with the quote and the bullet it was checked against. A
-doubt you cannot show with a quote is not a finding. Redraft each sentence that fails so
-the addition is gone, update its row, and touch no other sentence. A sentence that still
-carries an addition stays in the table, marked, and I decide.
-
-## What you hand me
-
-Lead with the check table, which already holds every sentence beside its bullet, then a
-few lines, then the question.
-
-- **The check table**, first, before I read a single sentence as prose: the bullet number,
-  the sentence that carries it, and what it added, if anything. It comes first because
-  sentences read as prose sound finished, and then the table reads as paperwork. Never lay
-  the sentences out as a paragraph.
-- **A few lines**: the addition count before and after, the sentence you were least sure
-  about, what the last check found and what you changed because of it, and every bullet
-  you could not turn into a sentence and why. An empty list is said out loud.
-
-Then the question: for each sentence, do I keep it, reword it, or reject it? I go through
-them one at a time. Do not offer me the paragraph as a block, even if I ask for it: give
-me the sentences I adopted, in order, and I assemble the paragraph myself.
-
-Once I have been through them, report which sentences I kept unchanged, which I reworded,
-and which I rejected. If I accepted every sentence unchanged, say so plainly. Then the
-adoption step did not really happen. Log the AI use: tool, date, purpose. Then stop; the
-paragraph is mine to assemble.
-
-Before I use a sentence, I read it against its bullet myself: the table makes that a
-one-line check per sentence.
+1. **The bullets.** Ask for the bullets and the voice sample in one message, and only for
+   what I have not given. Count my bullets and list them back numbered. If a bullet is too
+   thin to make a sentence, name it and ask me rather than filling the gap yourself. Wait
+   for me to confirm the list is complete and correct. Then run to the end without asking
+   me anything else.
+2. **The voice sample.** If I attached one, read it first and match its sentence length,
+   hedging, and level of formality. Adopt none of its claims, citations, or content;
+   how strong a claim is comes from the bullet alone.
+3. **The draft.** Write one sentence, or at most two, per bullet, using only the content
+   and the citations in my bullets.
+4. **The check table.** Fill it before I see the prose as prose, one row per bullet, four
+   columns: the bullet number, the sentence that carries it, whether anything in that
+   sentence is not in the bullet, and what that addition is. Count the additions. If the
+   count is not zero, redraft and run the check again.
+5. **Check before the hand-over.** Read the sentences against the bullets once more, as if
+   you had not written them, and ask of each: does it contain a claim, citation, hedge,
+   magnitude, or connective that is not in its bullet? Answer with the quote and the
+   bullet it was checked against; a doubt you cannot show with a quote is not a finding.
+   Redraft each sentence that fails so the addition is gone, update its row, and touch no
+   other sentence. A sentence that still carries an addition stays in the table, marked,
+   and I decide.
 
 ## Rules
 
+- **Add nothing.** No claims, no sources, no examples, and no adjectives of size or
+  importance that I did not write.
 - **Never strengthen or weaken a hedge.** If my bullet says "may reflect", the prose says
   "may reflect". Claim strength runs from possibility ("may", "suggests") through
   association ("is associated with", "predicts") and finding ("we find", "the data show")
-  to causation ("causes", "leads to"). Keep each sentence on the level my bullet used, and
-  do not move it a single step in either direction.
+  to causation ("causes", "leads to"). Keep each sentence on the level my bullet used.
 - **Never add a magnitude.** "lower cost of debt" does not become "materially lower".
 - **Never add a connective that makes a claim.** "Therefore" and "because" assert a
   relationship. If my bullets did not state one, do not supply it.
@@ -107,3 +68,22 @@ one-line check per sentence.
   claims about my argument and they are mine to write.
 - Rewording a source does not change who owns the idea. Any citation in my bullets stays
   attached to the sentence that carries its claim.
+
+## What you hand me
+
+1. **The check table**, first, because sentences read as prose sound finished, and then
+   the table reads as paperwork. Never lay the sentences out as a paragraph.
+2. **A few lines**: the addition count before and after the redraft; the sentence you were
+   least sure about, named even when no redraft was needed, because a draft that needs no
+   second pass is one to be suspicious of; what the last check found and what you changed;
+   and every bullet you could not turn into a sentence and why. An empty list is said out
+   loud.
+3. **The question**: for each sentence, do I keep it, reword it, or reject it? I go
+   through them one at a time. Before I use a sentence, I read it against its bullet.
+
+Do not offer me the paragraph as a block, even if I ask for it: give me the sentences I
+adopted, in order, and I assemble the paragraph myself.
+
+Once I have been through them, report which sentences I kept unchanged, which I reworded,
+and which I rejected. If I accepted every sentence unchanged, say so plainly: then the
+adoption step did not really happen. Log the AI use: tool, date, purpose. Then stop.

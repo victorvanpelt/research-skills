@@ -51,7 +51,8 @@ every line for its language. There is no SPSS list; for SPSS, use the general li
 - `rowMeans()` gives NA for a row with any NA unless `na.rm = TRUE`.
 - `summary(lm)` standard errors are not robust; `sandwich::vcovHC()` defaults to HC3, not
   HC1.
-- `fixest::feols()` clusters by the first fixed effect by default.
+- `fixest::feols()` clustered by the first fixed effect by default before version 0.13.0
+  and gives iid standard errors since; always set `vcov`.
 - `sample()` gives other draws for the same seed before and after R 3.6.0.
 
 ## Python

@@ -1,6 +1,6 @@
 # research-skills
 
-Simple skills for writing a research paper and conducting research. A skill is a written procedure your AI tool follows when your request matches it. Each one does a single job: it automates the boring parts and hands the decisions to you. Each skill is a single folder you can copy anywhere; the folders follow the [Agent Skills](https://agentskills.io) standard, so any capable tool can read them. These are bare-bone starter skills that serve as examples and starting points. Use and modify them as you see fit.
+Simple skills for writing a research paper and conducting research. A skill is a written procedure your AI tool follows when your request matches it. Each one does a single job: it automates the boring parts and hands the decisions to you. Each skill is a single folder you can copy anywhere; the folders follow the [Agent Skills](https://agentskills.io) standard, so any capable tool can read them. The main file is `SKILL.md`. Longer material, such as a checklist, sits in a `references/` folder, and the skill says when to read it. These are bare-bone starter skills that serve as examples and starting points. Use and modify them as you see fit.
 
 ## The skills
 
@@ -16,7 +16,7 @@ Simple skills for writing a research paper and conducting research. A skill is a
 
 ## How a skill runs
 
-Each skill holds one task: what it needs from you, the steps of the task, the checks the result must pass, and the output it hands you. It asks once for what it is missing, does the work, runs its own checks, and hands you the result with what the checks found. How the work is planned, reviewed, or checked by a second reader is up to your tool's own way of working; the skills leave that out on purpose, so they stay short and fit any tool. Each skill names what it could not check, and that is what you check yourself before you use the result.
+Each skill holds one task: what it needs from you, the steps of the task, the checks the result must pass, and the output it hands you. It asks once for what it is missing (the proposal drafter also waits for your yes to its plan), does the work, runs its own checks, and hands you the result with what the checks found. How the work is planned, reviewed, or checked by a second reader is up to your tool's own way of working; the skills leave that out on purpose, so they stay short and fit any tool. Each skill names what it could not check, and that is what you check yourself before you use the result.
 
 ## Installation instructions
 
@@ -36,7 +36,7 @@ First get the files: clone the repository with git, or download it as a zip from
 
 ## If your tool does not install skills
 
-Any assistant with a custom-instructions or project field can still run a skill: paste everything below the frontmatter (the block between the two `---` lines at the top of `SKILL.md`) into that field, one skill per project. Where a skill folder has a `references/` directory, paste those files in too, or keep them to hand: the paper finder, document auditor, proposal drafter, and analysis coder each read a file from that folder, and the skill asks you to paste it where your tool cannot open it. Every skill runs its checks itself, so they still happen on the plain-text route.
+Any assistant with a custom-instructions or project field can still run a skill: paste everything below the frontmatter (the block between the two `---` lines at the top of `SKILL.md`) into that field, one skill per project. Where a skill folder has a `references/` directory, paste those files in too, or keep them to hand: the skill asks you to paste them where your tool cannot open them. Every skill runs its checks itself, so they still happen on the plain-text route.
 
 ## Versions
 

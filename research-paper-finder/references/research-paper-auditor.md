@@ -15,8 +15,8 @@ again for the exact title plus the first author's surname, and compare four fiel
 the record you retrieve, never against what the list says: title, authors, venue, year.
 
 - **Confirmed on all four.** It stays.
-- **Confirmed with one field different.** It stays, corrected from the record, and the
-  difference is reported, naming the field that was wrong.
+- **Confirmed as the same paper, with one or more fields different.** It stays, corrected
+  from the record, and the difference is reported, naming each field that was wrong.
 - **Not found.** It is dropped. Never replaced, never softened to "possible".
 - **A field you cannot see in the fresh result.** Write "not confirmed" for that field
   rather than guessing, and never carry the candidate list's value over unchecked.

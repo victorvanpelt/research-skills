@@ -10,6 +10,24 @@ of this repository.
 Until 2026-10-07 this repository was named `student-skills`. The old address redirects to
 `github.com/victorvanpelt/research-skills`.
 
+## 3.1.0, 2026-12-21
+
+**All nine skills.** Each `SKILL.md` is shorter and has the same order: what goes in, what
+comes out, the steps, the rules, what the skill hands you, and the files it reads. The names
+of the steps and the questions you answer are the same, and so is what a skill does for you.
+Rules that stood in two places now stand in one.
+
+- **research-text-humanizer**: the list of signs moved to `references/signs.md`.
+- **research-english-editor**: the ways to mark changes in Word, LaTeX, Markdown, and PDF
+  moved to `references/marking.md`.
+- **research-document-auditor**: the definitions of Major, Medium, and Minor moved to
+  `references/checks.md`, beside the checks that use them.
+- **research-proposal-drafter**: how to write the design section, and what to read the draft
+  for, moved to `references/drafting.md`. The skill shows you the plan and waits for your yes
+  before it drafts.
+- If your tool cannot open the files in a skill folder, the skill asks you to paste them in
+  its first message, as before.
+
 ## 3.0.0, 2026-11-22
 
 **All nine skills.** The skills are lighter: each one now holds its task (what it needs
