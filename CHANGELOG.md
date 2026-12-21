@@ -13,9 +13,9 @@ Until 2026-10-07 this repository was named `student-skills`. The old address red
 ## 3.1.0, 2026-12-21
 
 **All nine skills.** Each `SKILL.md` is shorter and has the same order: what goes in, what
-comes out, the steps, the rules, what the skill hands you, and the files it reads. The names
-of the steps and the questions you answer are the same, and so is what a skill does for you.
-Rules that stood in two places now stand in one.
+comes out, the steps, the rules, what the skill hands you, and the files it reads. The
+questions you answer are the same, and so is what a skill does for you, apart from the
+repairs listed last. Rules that stood in two places now stand in one.
 
 - **research-text-humanizer**: the list of signs moved to `references/signs.md`.
 - **research-english-editor**: the ways to mark changes in Word, LaTeX, Markdown, and PDF
@@ -25,8 +25,23 @@ Rules that stood in two places now stand in one.
 - **research-proposal-drafter**: how to write the design section, and what to read the draft
   for, moved to `references/drafting.md`. The skill shows you the plan and waits for your yes
   before it drafts.
-- If your tool cannot open the files in a skill folder, the skill asks you to paste them in
-  its first message, as before.
+- If your tool cannot open the files in a skill folder, the skill asks you to paste them
+  before it starts the work.
+- Repairs of unclear or wrong lines:
+  - **research-proposal-drafter**: the text said both to ask nothing until the hand-over and
+    to wait for your yes to the plan; it now names both stops. A preliminary finding comes
+    only from what you gave.
+  - **research-document-auditor**: a reference check that cannot run is reported as not run,
+    and the other checks go on. An audit of a reference list alone also has its findings
+    confirmed.
+  - **research-paper-finder**: the existence check now says what happens when more than one
+    field of a real paper is wrong: it is corrected and reported.
+  - **research-english-editor**: the check of the clean file allows a sentence whose deletion
+    you accepted, and a PDF without an editable original ends with your answers.
+  - **research-feedback-reviser**: an item that needs a rewritten section is recorded as a
+    task.
+  - **research-analysis-coder**: the line on the default standard errors of `fixest::feols()`
+    was out of date; since version 0.13.0 they are iid.
 
 ## 3.0.0, 2026-11-22
 

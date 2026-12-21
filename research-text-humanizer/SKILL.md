@@ -30,7 +30,7 @@ from `references/signs.md`.
    the sample unless I already gave it; take a no for an answer. Where your tool cannot
    open `references/signs.md` from this folder, ask me to paste it in the same message.
    Wait for my answer. Then run to the end without asking me anything else.
-2. **The sample.** If I gave one, read it first and note how I write: sentence length,
+2. **The sample.** Say in one line whether you have it. If I gave one, read it first and note how I write: sentence length,
    hedging, connectives, how plain my verbs are. Then a flag can say "this is not how you
    write", the only claim this scan can honestly make.
 3. **The scan.** Read `references/signs.md` in full, then go through the passage against

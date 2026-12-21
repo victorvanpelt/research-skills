@@ -72,7 +72,7 @@ a response record with one line per item.
      research question, someone else's decision) becomes a task: what must happen first,
      roughly how long it takes, who decides, and what the draft would depend on. An
      unclear item becomes a question for the person who wrote the comment, in the words I
-     should use. An item that waits on another item is recorded as blocked, naming it.
+     should use.
 4. **The response record.** One line per item, in the numbering of step 2: drafted, with
    the draft number and where it goes; a task, with what it waits on; a question for the
    person who wrote the comment; or blocked by another item, naming it. Each record names

@@ -49,7 +49,7 @@ you noticed either, and check neither.
 
    If all I gave you is a reference list, do not ask for a document I did not offer: skip
    the rest of the intake and the memo, run Check 1 alone, take its findings through steps 4
-   and 5, and say first that only the references were checked.
+   and 5 without the parts on the memo, and say first that only the references were checked.
 2. **The memo**, under a page: the checks you will run, one line each; the three to five
    kinds of error this document most invites, each with why (such as a reference list
    typed by hand); what is out of scope; and what you cannot verify with what I gave you,
@@ -60,7 +60,8 @@ you noticed either, and check neither.
    severity by the definitions in that file. Do not stop to ask me anything between here
    and the hand-over.
 4. **Review the findings** together once: merge one problem found by two checks, keeping
-   the higher severity, and look once more for the kinds of error the memo named.
+   the higher severity, and look once more for the kinds of error the memo named. Change
+   nothing else.
 5. **Confirm the findings.** Read the report against the document as if you had run none
    of the checks, and ask of every finding:
    1. Is the quoted passage in my document, word for word?

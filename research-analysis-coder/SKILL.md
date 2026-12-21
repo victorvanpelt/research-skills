@@ -91,7 +91,9 @@ checks I set in advance.
 1. **The script**: save it next to my data with today's date in the file name where your
    tool can write files, and say where it is; where it cannot, show it in full. Add one
    line on what it computes and how to run it.
-2. **A few lines on how it was made**: what the checks found and what you changed; what
+2. **A few lines on how it was made**: what the checks found and what you changed, and
+   that the script runs from a clean start, uses only functions and options that exist, and
+   depends on nothing in this conversation; what
    you changed because my instructions conflicted with the data or with each other; every
    choice I still have to make, stated as a choice and not filled in for me; any finding
    you could not resolve, with both positions; and what you were not certain about or
